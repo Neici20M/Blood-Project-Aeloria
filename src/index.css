@@ -42,10 +42,18 @@
   --transition-bounce: 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
+/* ==========================================================================
+   CURSOR PERSONALIZADO: GOTA DE SANGRE
+   ========================================================================== */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='32' viewBox='0 0 28 32'><path d='M14 2 C14 2, 2 15, 2 21 C2 27.6, 7.4 32, 14 32 C20.6 32, 26 27.6, 26 21 C26 15, 14 2, 14 2 Z' fill='%23C1272D' stroke='%235C0A1A' stroke-width='1.5'/><path d='M14 5 C14 5, 6 15, 6 20 C6 22, 7 24, 9 26 C8 24, 8 20, 10 16 C12 12, 14 5, 14 5 Z' fill='%23FFFFFF' opacity='0.75'/></svg>") 14 2, auto;
+}
+
+button, a, select, input, [role="button"], label, .btn-primary, .btn-secondary, .card-white {
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='32' viewBox='0 0 28 32'><path d='M14 2 C14 2, 2 15, 2 21 C2 27.6, 7.4 32, 14 32 C20.6 32, 26 27.6, 26 21 C26 15, 14 2, 14 2 Z' fill='%23E5252D' stroke='%23FFFFFF' stroke-width='1.5'/><circle cx='14' cy='22' r='4' fill='%23FFFFFF'/><path d='M14 5 C14 5, 6 15, 6 20 C6 22, 7 24, 9 26 C8 24, 8 20, 10 16 C12 12, 14 5, 14 5 Z' fill='%23FFFFFF' opacity='0.85'/></svg>") 14 2, pointer !important;
 }
 
 html {
@@ -274,15 +282,11 @@ button {
 }
 
 .nav-logo-icon {
-  width: 44px;
-  height: 44px;
-  background: linear-gradient(135deg, var(--color-blood-red), var(--color-wine-red));
-  border-radius: 12px;
+  width: 48px;
+  height: 48px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--color-white);
-  box-shadow: 0 4px 12px rgba(193, 39, 45, 0.3);
 }
 
 .nav-links {

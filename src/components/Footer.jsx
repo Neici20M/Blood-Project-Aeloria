@@ -23,23 +23,20 @@ export default function Footer() {
           borderBottom: '1px solid var(--color-border)'
         }}>
 
-          {/* Columna 1: Logo Blood Project y Frase del wireframe */}
+          {/* Columna 1: Logo Blood Project oficial y Frase del wireframe */}
           <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '14px' }}>
-              <div style={{
-                width: '40px',
-                height: '40px',
-                borderRadius: '10px',
-                background: 'linear-gradient(135deg, #C1272D 0%, #5C0A1A 100%)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                color: '#FFFFFF'
-              }}>
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
-                </svg>
-              </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '14px' }}>
+              <img 
+                src="/blood-project-logo.jpg" 
+                alt="Blood Project Logo" 
+                style={{
+                  width: '48px',
+                  height: '48px',
+                  objectFit: 'contain',
+                  borderRadius: '10px',
+                  filter: 'drop-shadow(0 4px 8px rgba(193, 39, 45, 0.25))'
+                }}
+              />
               <span style={{
                 fontFamily: 'var(--font-display)',
                 fontWeight: 800,
@@ -192,9 +189,7 @@ export default function Footer() {
 
         </div>
 
-        {/* Sección de créditos exigida por el usuario:
-            "prouecto creado por Jayla lozano y Neici muñoz"
-            "Desarrollado por el grupo AELORIA" */}
+        {/* Sección de créditos oficial */}
         <div style={{
           paddingTop: '32px',
           textAlign: 'center',

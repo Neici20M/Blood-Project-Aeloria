@@ -21,22 +21,19 @@ export default function Navbar({ onOpenDonorModal }) {
     }}>
       <div className="container nav-container" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '80px' }}>
         
-        {/* LOGO BLOOD PROJECT */}
-        <a href="#inicio" className="nav-logo" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '12px' }}>
-          <div className="nav-logo-icon" style={{
-            width: '42px',
-            height: '42px',
-            borderRadius: '12px',
-            background: 'linear-gradient(135deg, #C1272D 0%, #5C0A1A 100%)',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            boxShadow: '0 4px 12px rgba(193, 39, 45, 0.3)'
-          }}>
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
-            </svg>
-          </div>
+        {/* LOGO OFICIAL BLOOD PROJECT CON LA IMAGEN SUBIDA */}
+        <a href="#inicio" className="nav-logo" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '14px' }}>
+          <img 
+            src="/blood-project-logo.jpg" 
+            alt="Blood Project Logo" 
+            style={{
+              width: '52px',
+              height: '52px',
+              objectFit: 'contain',
+              borderRadius: '10px',
+              filter: 'drop-shadow(0 4px 8px rgba(193, 39, 45, 0.25))'
+            }}
+          />
           <div style={{ display: 'flex', flexDirection: 'column' }}>
             <span style={{
               fontFamily: 'var(--font-display)',
@@ -60,7 +57,7 @@ export default function Navbar({ onOpenDonorModal }) {
           </div>
         </a>
 
-        {/* Enlaces de navegación limpios (sin botón al lado ni sedes) */}
+        {/* Enlaces de navegación limpios */}
         <nav style={{ display: 'flex', alignItems: 'center' }}>
           <ul className="nav-links" style={{ display: 'flex', listStyle: 'none', gap: '26px', margin: 0, padding: 0 }}>
             <li><a href="#inicio" className="nav-link">Inicio</a></li>

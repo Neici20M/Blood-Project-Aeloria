@@ -158,116 +158,90 @@ export default function Hero({ onOpenDonorModal }) {
           </div>
         </div>
 
-        {/* Columna Derecha: Ilustración Principal Científica y Emotiva */}
+        {/* Columna Derecha: IMAGEN PRINCIPAL OFICIAL DE BLOOD PROJECT */}
         <div style={{
           position: 'relative',
           display: 'flex',
           justifyContent: 'center',
           alignItems: 'center'
         }}>
-          {/* Tarjeta contenedora de la ilustración */}
+          {/* Tarjeta contenedora de la imagen principal */}
           <div className="card-white" style={{
             width: '100%',
             maxWidth: '480px',
-            padding: '36px',
-            borderRadius: '28px',
-            border: '2px solid rgba(193, 39, 45, 0.15)',
-            boxShadow: '0 20px 45px rgba(92, 10, 26, 0.1)',
+            padding: '36px 28px',
+            borderRadius: '32px',
+            border: '2px solid rgba(193, 39, 45, 0.2)',
+            boxShadow: '0 24px 50px rgba(92, 10, 26, 0.15)',
             background: 'linear-gradient(180deg, #FFFFFF 0%, #FAF6EE 100%)',
-            textAlign: 'center'
+            textAlign: 'center',
+            position: 'relative'
           }}>
             
-            {/* Animación central de gota de sangre y corazón */}
-            <div style={{ position: 'relative', width: '220px', height: '220px', margin: '0 auto 24px auto' }}>
-              
-              {/* Círculo pulsante de vida */}
-              <div style={{
-                position: 'absolute',
-                top: 0,
-                left: 0,
-                width: '100%',
-                height: '100%',
-                borderRadius: '50%',
-                background: 'radial-gradient(circle, rgba(193, 39, 45, 0.2) 0%, rgba(255,255,255,0) 70%)',
-                animation: 'pulseHeart 2.5s infinite ease-in-out'
-              }} />
+            {/* Halo pulsante de vida detrás de la bolsa de sangre */}
+            <div style={{
+              position: 'absolute',
+              top: '50%',
+              left: '50%',
+              transform: 'translate(-50%, -50%)',
+              width: '280px',
+              height: '280px',
+              borderRadius: '50%',
+              background: 'radial-gradient(circle, rgba(193, 39, 45, 0.22) 0%, rgba(255, 255, 255, 0) 70%)',
+              animation: 'pulseHeart 2.5s infinite ease-in-out',
+              pointerEvents: 'none'
+            }} />
 
-              {/* SVG estilizado de Gota de Sangre y Células */}
-              <svg viewBox="0 0 200 200" width="220" height="220" style={{ filter: 'drop-shadow(0 12px 24px rgba(193, 39, 45, 0.35))' }}>
-                <defs>
-                  <linearGradient id="bloodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#C1272D" />
-                    <stop offset="100%" stopColor="#5C0A1A" />
-                  </linearGradient>
-                  <linearGradient id="glossGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.6" />
-                    <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
-                  </linearGradient>
-                </defs>
-
-                {/* Gota de Sangre Orgánica */}
-                <path 
-                  d="M100 25 C100 25, 45 95, 45 135 C45 168, 69 190, 100 190 C131 190, 155 168, 155 135 C155 95, 100 25, 100 25 Z" 
-                  fill="url(#bloodGrad)" 
-                />
-
-                {/* Brillo especular */}
-                <path 
-                  d="M100 40 C100 40, 60 98, 60 130 C60 145, 70 160, 85 168 C75 155, 75 130, 85 105 C92 88, 100 40, 100 40 Z" 
-                  fill="url(#glossGrad)" 
-                />
-
-                {/* Símbolo de Corazón / Vida interior */}
-                <path 
-                  d="M100 148 L93.5 142 C70 120.7 55 107 55 90 C55 76 66 65 80 65 C88 65 95.5 68.7 100 74.5 C104.5 68.7 112 65 120 65 C134 65 145 76 145 90 C145 107 130 120.7 106.5 142 L100 148 Z" 
-                  fill="#FFFFFF" 
-                  transform="scale(0.38) translate(162, 175)"
-                />
-
-                {/* Pulso electrocardiograma */}
-                <path 
-                  d="M68 135 L84 135 L90 122 L97 148 L104 116 L111 142 L116 135 L132 135" 
-                  fill="none" 
-                  stroke="#FFFFFF" 
-                  strokeWidth="3.5" 
-                  strokeLinecap="round" 
-                  strokeLinejoin="round" 
-                />
-              </svg>
+            {/* IMAGEN PRINCIPAL: Bolsa de sangre oficial de Blood Project */}
+            <div style={{ position: 'relative', zIndex: 2, padding: '10px 0' }}>
+              <img 
+                src="/blood-project-logo.jpg" 
+                alt="Blood Project: Aeloria" 
+                style={{
+                  width: '100%',
+                  maxWidth: '360px',
+                  height: 'auto',
+                  objectFit: 'contain',
+                  filter: 'drop-shadow(0 16px 28px rgba(92, 10, 26, 0.28))',
+                  animation: 'floatGentle 4.5s ease-in-out infinite'
+                }}
+              />
             </div>
 
             {/* Texto de la tarjeta */}
-            <h3 style={{
-              fontSize: '1.45rem',
-              color: 'var(--color-wine-red)',
-              fontWeight: 800,
-              marginBottom: '8px'
-            }}>
-              Tu Sangre Conecta Vidas
-            </h3>
-            
-            <p style={{
-              fontSize: '0.98rem',
-              color: 'var(--color-text-muted)',
-              marginBottom: '18px',
-              lineHeight: 1.5
-            }}>
-              Un recurso biológico irremplazable. La ciencia aún no puede fabricar sangre en laboratorio; solo la solidaridad humana puede dar vida.
-            </p>
+            <div style={{ position: 'relative', zIndex: 2, marginTop: '16px' }}>
+              <h3 style={{
+                fontSize: '1.45rem',
+                color: 'var(--color-wine-red)',
+                fontWeight: 800,
+                marginBottom: '6px'
+              }}>
+                Cada Gota Cuenta en Iquitos
+              </h3>
+              
+              <p style={{
+                fontSize: '0.94rem',
+                color: 'var(--color-text-muted)',
+                marginBottom: '16px',
+                lineHeight: 1.5
+              }}>
+                Un recurso biológico irremplazable. Tu donación voluntaria es el latido de esperanza que salva vidas.
+              </p>
 
-            {/* Pill informativa */}
-            <div style={{
-              backgroundColor: 'var(--color-beige)',
-              border: '1px solid var(--color-border)',
-              borderRadius: '16px',
-              padding: '12px 18px',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'space-between',
-              fontSize: '0.88rem'
-            }}>
-              <span style={{ fontWeight: 700, color: 'var(--color-wine-red)' }}>📍 Banco de Sangre Iquitos</span>
-              <span style={{ color: 'var(--color-blood-red)', fontWeight: 700 }}>Abierto hoy</span>
+              {/* Botón rápido en la tarjeta */}
+              <button
+                type="button"
+                onClick={onOpenDonorModal}
+                className="btn-primary"
+                style={{
+                  width: '100%',
+                  padding: '12px 24px',
+                  fontSize: '0.96rem',
+                  borderRadius: '9999px'
+                }}
+              >
+                Ser Donante Voluntario
+              </button>
             </div>
           </div>
         </div>

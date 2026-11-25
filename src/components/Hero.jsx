@@ -1,6 +1,6 @@
 import React from 'react'
 
-export default function Hero() {
+export default function Hero({ onOpenDonorModal }) {
   return (
     <section id="inicio" style={{
       paddingTop: '130px',
@@ -89,27 +89,30 @@ export default function Hero() {
             Una frase motivadora breve: <strong style={{ color: 'var(--color-wine-red)' }}>tu gesto solidario</strong> le da una nueva oportunidad a quien más lo necesita en los hospitales de nuestra región.
           </p>
 
-          {/* BOTONES PRINCIPALES SOLICITADOS: "Quiero ser donante" y "Desmentir mitos" */}
+          {/* BOTONES PRINCIPALES: "Quiero ser donante" (abre el globo de registro) y "Desmentir mitos" */}
           <div style={{
             display: 'flex',
             flexWrap: 'wrap',
             gap: '16px',
             alignItems: 'center'
           }}>
-            <a 
-              href="#formulario" 
+            <button 
+              type="button"
+              onClick={onOpenDonorModal}
               className="btn-primary" 
               style={{
                 fontSize: '1.05rem',
                 padding: '16px 36px',
-                borderRadius: '9999px'
+                borderRadius: '9999px',
+                border: 'none',
+                cursor: 'pointer'
               }}
             >
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
               </svg>
               Quiero ser donante
-            </a>
+            </button>
 
             <a 
               href="#mitos" 
@@ -155,7 +158,7 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Columna Derecha: Ilustración Principal Científica y Emotiva (como en el wireframe) */}
+        {/* Columna Derecha: Ilustración Principal Científica y Emotiva */}
         <div style={{
           position: 'relative',
           display: 'flex',
@@ -233,7 +236,7 @@ export default function Hero() {
               </svg>
             </div>
 
-            {/* Texto de la tarjeta según wireframe */}
+            {/* Texto de la tarjeta */}
             <h3 style={{
               fontSize: '1.45rem',
               color: 'var(--color-wine-red)',

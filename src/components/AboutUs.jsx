@@ -23,62 +23,69 @@ export default function AboutUs() {
           alignItems: 'center'
         }}>
 
-          {/* Columna Izquierda: Tarjeta del Equipo */}
+          {/* Columna Izquierda: Tarjeta del Equipo con la imagen oficial de Aeloria */}
           <div className="card-white" style={{
-            borderRadius: '24px',
+            borderRadius: '26px',
             padding: '24px',
-            textAlign: 'center'
+            textAlign: 'center',
+            boxShadow: '0 16px 36px rgba(0, 0, 0, 0.45)'
           }}>
+            {/* Imagen del Equipo Aeloria subida por el usuario */}
             <div style={{
-              minHeight: '290px',
-              borderRadius: '18px',
-              background: 'linear-gradient(135deg, rgba(193, 39, 45, 0.08) 0%, rgba(92, 10, 26, 0.15) 100%)',
-              border: '2px dashed var(--color-border)',
-              display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              justifyContent: 'center',
-              padding: '32px'
+              position: 'relative',
+              borderRadius: '20px',
+              overflow: 'hidden',
+              marginBottom: '20px',
+              border: '2px solid rgba(193, 39, 45, 0.2)',
+              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.15)'
             }}>
-              {/* Ilustración de equipo y solidaridad */}
+              <img 
+                src="/equipo-aeloria.jpg" 
+                alt="Equipo AELORIA" 
+                style={{
+                  width: '100%',
+                  maxHeight: '270px',
+                  objectFit: 'cover',
+                  display: 'block',
+                  transition: 'transform 0.4s ease'
+                }}
+              />
+              
+              {/* Badge flotante en la imagen */}
               <div style={{
-                width: '84px',
-                height: '84px',
-                borderRadius: '50%',
-                backgroundColor: 'var(--color-white)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                boxShadow: 'var(--shadow-md)',
-                marginBottom: '16px',
-                color: 'var(--color-blood-red)'
+                position: 'absolute',
+                bottom: '12px',
+                left: '12px',
+                backgroundColor: 'rgba(92, 10, 26, 0.88)',
+                color: '#FFFFFF',
+                fontSize: '0.78rem',
+                fontWeight: 800,
+                padding: '5px 14px',
+                borderRadius: '8px',
+                backdropFilter: 'blur(6px)',
+                letterSpacing: '0.04em'
               }}>
-                <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
-                  <circle cx="9" cy="7" r="4"/>
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-                </svg>
+                AELORIA INICIATIVA
               </div>
+            </div>
 
-              <h4 style={{ color: 'var(--color-wine-red)', fontSize: '1.3rem', marginBottom: '8px' }}>
-                Equipo AELORIA
-              </h4>
-              <p style={{ color: 'var(--color-black)', fontSize: '0.96rem', maxWidth: '340px' }}>
-                Liderado por <strong style={{ color: 'var(--color-blood-red)' }}>Jayla Lozano</strong> y <strong style={{ color: 'var(--color-blood-red)' }}>Neici Muñoz</strong>, comprometidas con transformar la salud pública en Iquitos.
-              </p>
+            <h4 style={{ color: 'var(--color-wine-red)', fontSize: '1.4rem', fontWeight: 800, marginBottom: '8px' }}>
+              Equipo AELORIA
+            </h4>
+            
+            <p style={{ color: 'var(--color-black)', fontSize: '0.98rem', maxWidth: '360px', margin: '0 auto 16px auto', lineHeight: 1.5 }}>
+              Liderado por <strong style={{ color: 'var(--color-blood-red)' }}>Jayla Lozano</strong> y <strong style={{ color: 'var(--color-blood-red)' }}>Neici Muñoz</strong>, comprometidas con transformar la salud pública en Iquitos.
+            </p>
 
-              <div style={{
-                display: 'flex',
-                gap: '8px',
-                marginTop: '18px',
-                flexWrap: 'wrap',
-                justifyContent: 'center'
-              }}>
-                <span style={{ fontSize: '0.8rem', background: 'var(--color-white)', padding: '5px 12px', borderRadius: '12px', fontWeight: 700, color: 'var(--color-black)', boxShadow: '0 2px 6px rgba(0,0,0,0.1)' }}>🎓 Científico</span>
-                <span style={{ fontSize: '0.8rem', background: 'var(--color-white)', padding: '5px 12px', borderRadius: '12px', fontWeight: 700, color: 'var(--color-black)', boxShadow: '0 2px 6px rgba(0,0,0,0.1)' }}>❤️ Emotivo</span>
-                <span style={{ fontSize: '0.8rem', background: 'var(--color-white)', padding: '5px 12px', borderRadius: '12px', fontWeight: 700, color: 'var(--color-black)', boxShadow: '0 2px 6px rgba(0,0,0,0.1)' }}>🌴 Iquitos, Perú</span>
-              </div>
+            <div style={{
+              display: 'flex',
+              gap: '8px',
+              flexWrap: 'wrap',
+              justifyContent: 'center'
+            }}>
+              <span style={{ fontSize: '0.8rem', background: 'var(--color-beige-light)', padding: '5px 12px', borderRadius: '12px', fontWeight: 700, color: 'var(--color-wine-red)', border: '1px solid var(--color-border)' }}>🎓 Científico</span>
+              <span style={{ fontSize: '0.8rem', background: 'var(--color-beige-light)', padding: '5px 12px', borderRadius: '12px', fontWeight: 700, color: 'var(--color-blood-red)', border: '1px solid var(--color-border)' }}>❤️ Emotivo</span>
+              <span style={{ fontSize: '0.8rem', background: 'var(--color-beige-light)', padding: '5px 12px', borderRadius: '12px', fontWeight: 700, color: 'var(--color-black)', border: '1px solid var(--color-border)' }}>🌴 Iquitos, Perú</span>
             </div>
           </div>
 

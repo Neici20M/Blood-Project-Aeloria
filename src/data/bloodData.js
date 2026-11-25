@@ -14,9 +14,9 @@ export const PALETTE = {
 
 export const SCIENTIFIC_STATS = [
   {
-    value: '640,000+',
-    label: 'Unidades necesarias al año en Perú',
-    description: 'Según el PRONAHEBAS (Minsa), se requiere este volumen para garantizar la seguridad transfusional nacional.',
+    value: '9,600 - 10,000',
+    label: 'Unidades necesarias al año en Iquitos',
+    description: 'Un promedio de 800 unidades mensuales requeridas para abastecer a los hospitales de la ciudad y la región Loreto.',
   },
   {
     value: '< 1.5%',

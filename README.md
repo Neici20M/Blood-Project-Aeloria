@@ -25,7 +25,7 @@
 1. **Menú de Navegación Fijo:** Acceso rápido y scroll suave a cada sección.
 2. **Hero Principal:** Título destacado *"Blood Project: Aeloria"*, eslogan *"DONAR SANGRE ES SALVAR VIDAS"*, ilustración biológica y botones *"Quiero ser donante"* y *"Desmentir mitos"*.
 3. **Sobre Nosotros:** Propósito, misión y visión del grupo AELORIA.
-4. **La Problemática Científica:** Cifras oficiales de necesidad transfusional (más de 640,000 unidades anuales en Perú, <1.5% de donación voluntaria) y enfermedades críticas (leucemia, dengue hemorrágico, hemorragias postparto, anemia infantil).
+4. **La Problemática Científica:** Cifras oficiales de necesidad transfusional (9,600 a 10,000 unidades anuales en Iquitos, promedio de 800 unidades mensuales para la región Loreto, <1.5% de donación voluntaria) y enfermedades críticas (leucemia, dengue hemorrágico, hemorragias postparto, anemia infantil).
 5. **Importancia de Donar:** Fraccionamiento de los 450 ml en hematíes, plaquetas y plasma; cómo 1 donación salva hasta 3 vidas y beneficios para el donante.
 6. **4 Tarjetas Motivacionales:** Animaciones interactivas sobre impacto, renovación celular, compromiso regional y altruismo.
 7. **Mitos vs. Verdades:** Tarjetas interactivas con clic para revelar la evidencia médica y derribar temores comunes.

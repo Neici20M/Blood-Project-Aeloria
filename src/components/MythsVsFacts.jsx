@@ -27,29 +27,107 @@ export default function MythsVsFacts() {
   }
 
   return (
-    <section id="mitos" className="section-white" style={{ paddingTop: '85px', paddingBottom: '95px' }}>
-      <div className="container">
+    <section 
+      id="mitos" 
+      style={{ 
+        paddingTop: '90px', 
+        paddingBottom: '100px',
+        background: 'linear-gradient(165deg, #5C0A1A 0%, #3F0511 60%, #2A030A 100%)',
+        color: '#FFFFFF',
+        position: 'relative',
+        overflow: 'hidden'
+      }}
+    >
+      {/* Círculos decorativos de fondo con iluminación suave */}
+      <div style={{
+        position: 'absolute',
+        top: '-15%',
+        right: '-10%',
+        width: '500px',
+        height: '500px',
+        borderRadius: '50%',
+        background: 'radial-gradient(circle, rgba(193, 39, 45, 0.25) 0%, rgba(92, 10, 26, 0) 70%)',
+        pointerEvents: 'none'
+      }} />
+
+      <div style={{
+        position: 'absolute',
+        bottom: '-15%',
+        left: '-10%',
+        width: '450px',
+        height: '450px',
+        borderRadius: '50%',
+        background: 'radial-gradient(circle, rgba(193, 39, 45, 0.2) 0%, rgba(92, 10, 26, 0) 70%)',
+        pointerEvents: 'none'
+      }} />
+
+      <div className="container" style={{ position: 'relative', zIndex: 2 }}>
         
-        {/* Cabecera de sección */}
-        <div className="section-header">
-          <div className="section-badge">INTERACTIVO EN 3D</div>
-          <h2 className="section-title">MITOS Y VERDADES SOBRE DONAR SANGRE</h2>
-          <p className="section-subtitle">
+        {/* Cabecera de sección sobre fondo rojo oscuro */}
+        <div className="section-header" style={{ marginBottom: '48px' }}>
+          <div style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '8px',
+            backgroundColor: 'rgba(255, 255, 255, 0.15)',
+            color: 'var(--color-beige)',
+            padding: '6px 18px',
+            borderRadius: '9999px',
+            fontSize: '0.84rem',
+            fontWeight: 800,
+            letterSpacing: '0.08em',
+            textTransform: 'uppercase',
+            marginBottom: '14px',
+            backdropFilter: 'blur(4px)'
+          }}>
+            🔄 INTERACTIVO EN 3D
+          </div>
+
+          <h2 style={{
+            fontSize: 'clamp(2rem, 4.5vw, 2.9rem)',
+            color: '#FFFFFF',
+            fontWeight: 900,
+            marginBottom: '14px',
+            letterSpacing: '-0.02em'
+          }}>
+            MITOS Y VERDADES SOBRE DONAR SANGRE
+          </h2>
+
+          <p style={{
+            fontSize: '1.12rem',
+            color: 'var(--color-beige)',
+            lineHeight: 1.6,
+            maxWidth: '720px',
+            margin: '0 auto'
+          }}>
             Haz clic en cada tarjeta para <strong>girarla en 3D</strong> y descubrir la realidad médica detrás de cada creencia popular.
           </p>
 
-          <div style={{ marginTop: '18px' }}>
+          <div style={{ marginTop: '22px' }}>
             <button
               type="button"
               onClick={flipAll}
-              className="btn-outline"
               style={{
+                backgroundColor: 'rgba(255, 255, 255, 0.12)',
+                color: '#FFFFFF',
+                border: '1.5px solid rgba(255, 255, 255, 0.4)',
                 borderRadius: '9999px',
-                padding: '8px 22px',
-                fontSize: '0.88rem',
+                padding: '9px 24px',
+                fontSize: '0.9rem',
+                fontWeight: 700,
                 display: 'inline-flex',
                 alignItems: 'center',
-                gap: '8px'
+                gap: '8px',
+                cursor: 'pointer',
+                transition: 'all 0.25s ease'
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.backgroundColor = '#FFFFFF'
+                e.currentTarget.style.color = 'var(--color-wine-red)'
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.12)'
+                e.currentTarget.style.color = '#FFFFFF'
               }}
             >
               <span>🔄</span> Girar todas las tarjetas a la vez
@@ -91,7 +169,7 @@ export default function MythsVsFacts() {
                 }}>
                   
                   {/* ========================================================
-                      CARA FRONTAL: EL MITO
+                      CARA FRONTAL: EL MITO (Tarjeta Blanca de Alto Contraste)
                      ======================================================== */}
                   <div style={{
                     position: 'absolute',
@@ -104,15 +182,15 @@ export default function MythsVsFacts() {
                     backgroundColor: 'var(--color-white)',
                     borderRadius: '24px',
                     padding: '30px 26px',
-                    border: '2px solid var(--color-border)',
-                    boxShadow: '0 8px 24px rgba(17, 17, 17, 0.07)',
+                    border: '2px solid rgba(255, 255, 255, 0.8)',
+                    boxShadow: '0 12px 30px rgba(0, 0, 0, 0.25)',
                     display: 'flex',
                     flexDirection: 'column',
                     justifyContent: 'space-between',
                     boxSizing: 'border-box'
                   }}>
                     <div>
-                      {/* Badge superior */}
+                      {/* Header del Frente */}
                       <div style={{
                         display: 'flex',
                         alignItems: 'center',
@@ -140,11 +218,11 @@ export default function MythsVsFacts() {
                           borderRadius: '8px',
                           border: '1px solid var(--color-border)'
                         }}>
-                          Girar ↻
+                          Toca para girar ↻
                         </span>
                       </div>
 
-                      {/* Texto del Mito con comillas grandes */}
+                      {/* Texto del Mito */}
                       <h4 style={{
                         fontSize: '1.2rem',
                         color: 'var(--color-black)',
@@ -158,7 +236,7 @@ export default function MythsVsFacts() {
                       </h4>
                     </div>
 
-                    {/* Botón visual de instrucción al pie de la cara frontal */}
+                    {/* Botón visual de instrucción */}
                     <div style={{
                       display: 'flex',
                       alignItems: 'center',
@@ -184,7 +262,7 @@ export default function MythsVsFacts() {
                   </div>
 
                   {/* ========================================================
-                      CARA TRASERA: LA REALIDAD / VERDAD CIENTÍFICA
+                      CARA TRASERA: LA REALIDAD (Fondo Rojo Oscuro Elegante)
                      ======================================================== */}
                   <div style={{
                     position: 'absolute',
@@ -195,18 +273,18 @@ export default function MythsVsFacts() {
                     backfaceVisibility: 'hidden',
                     WebkitBackfaceVisibility: 'hidden',
                     transform: 'rotateY(180deg)',
-                    background: 'linear-gradient(145deg, #FFFFFF 0%, #F5EEDD 100%)',
+                    background: 'linear-gradient(145deg, #420612 0%, #200207 100%)',
                     borderRadius: '24px',
                     padding: '30px 26px',
-                    border: '2.5px solid var(--color-wine-red)',
-                    boxShadow: '0 16px 36px rgba(92, 10, 26, 0.22)',
+                    border: '2px solid rgba(245, 238, 221, 0.4)',
+                    boxShadow: '0 16px 36px rgba(0, 0, 0, 0.4)',
                     display: 'flex',
                     flexDirection: 'column',
                     justifyContent: 'space-between',
                     boxSizing: 'border-box'
                   }}>
                     <div>
-                      {/* Badge superior de verdad */}
+                      {/* Header de la Cara Trasera */}
                       <div style={{
                         display: 'flex',
                         alignItems: 'center',
@@ -230,9 +308,9 @@ export default function MythsVsFacts() {
 
                         <span style={{
                           fontSize: '0.78rem',
-                          color: 'var(--color-wine-red)',
+                          color: 'var(--color-beige)',
                           fontWeight: 700,
-                          backgroundColor: '#FFFFFF',
+                          backgroundColor: 'rgba(255, 255, 255, 0.12)',
                           padding: '3px 8px',
                           borderRadius: '8px'
                         }}>
@@ -240,10 +318,10 @@ export default function MythsVsFacts() {
                         </span>
                       </div>
 
-                      {/* Explicación de la Realidad */}
+                      {/* Explicación de la Realidad en blanco */}
                       <p style={{
                         fontSize: '1rem',
-                        color: 'var(--color-black)',
+                        color: '#FFFFFF',
                         lineHeight: 1.55,
                         fontWeight: 600,
                         marginBottom: '12px'
@@ -253,27 +331,28 @@ export default function MythsVsFacts() {
 
                       {/* Evidencia médica */}
                       <div style={{
-                        backgroundColor: 'rgba(92, 10, 26, 0.08)',
+                        backgroundColor: 'rgba(255, 255, 255, 0.1)',
                         padding: '8px 12px',
                         borderRadius: '10px',
                         fontSize: '0.82rem',
-                        color: 'var(--color-wine-red)',
-                        fontWeight: 600
+                        color: 'var(--color-beige)',
+                        fontWeight: 600,
+                        border: '1px solid rgba(255, 255, 255, 0.15)'
                       }}>
                         🔬 <strong>Evidencia:</strong> {item.scientificReason}
                       </div>
                     </div>
 
-                    {/* Botón de voltear al pie de la cara trasera */}
+                    {/* Botón de voltear al pie */}
                     <div style={{
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
                       paddingTop: '12px',
-                      borderTop: '1px solid rgba(92, 10, 26, 0.15)',
+                      borderTop: '1px solid rgba(255, 255, 255, 0.2)',
                       marginTop: '12px'
                     }}>
-                      <span style={{ fontSize: '0.82rem', color: 'var(--color-wine-red)', fontWeight: 700 }}>
+                      <span style={{ fontSize: '0.82rem', color: 'var(--color-beige)', fontWeight: 700 }}>
                         ↺ Toca para girar al mito
                       </span>
                     </div>

@@ -7,10 +7,11 @@ export default function Footer() {
 
   return (
     <footer style={{
-      backgroundColor: 'var(--color-white)',
-      borderTop: '2px solid var(--color-border)',
+      backgroundColor: '#1E0105',
+      borderTop: '1px solid rgba(255, 255, 255, 0.15)',
       paddingTop: '70px',
-      paddingBottom: '40px'
+      paddingBottom: '40px',
+      color: '#FFFFFF'
     }}>
       <div className="container">
         
@@ -20,7 +21,7 @@ export default function Footer() {
           gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
           gap: '40px',
           paddingBottom: '48px',
-          borderBottom: '1px solid var(--color-border)'
+          borderBottom: '1px solid rgba(255, 255, 255, 0.15)'
         }}>
 
           {/* Columna 1: Logo Blood Project oficial y Frase del wireframe */}
@@ -34,14 +35,14 @@ export default function Footer() {
                   height: '48px',
                   objectFit: 'contain',
                   borderRadius: '10px',
-                  filter: 'drop-shadow(0 4px 8px rgba(193, 39, 45, 0.25))'
+                  filter: 'drop-shadow(0 4px 8px rgba(229, 37, 45, 0.4))'
                 }}
               />
               <span style={{
                 fontFamily: 'var(--font-display)',
                 fontWeight: 800,
                 fontSize: '1.25rem',
-                color: 'var(--color-wine-red)',
+                color: '#FFFFFF',
                 letterSpacing: '0.04em'
               }}>
                 BLOOD PROJECT
@@ -51,7 +52,7 @@ export default function Footer() {
             {/* Texto exacto del wireframe */}
             <p style={{
               fontSize: '0.98rem',
-              color: 'var(--color-text)',
+              color: 'var(--color-beige)',
               marginBottom: '16px',
               fontWeight: 500
             }}>
@@ -60,7 +61,7 @@ export default function Footer() {
 
             <p style={{
               fontSize: '0.88rem',
-              color: 'var(--color-text-muted)',
+              color: 'rgba(245, 238, 221, 0.75)',
               lineHeight: 1.5
             }}>
               Una iniciativa dedicada a sensibilizar e interconectar a la comunidad loretana con los bancos de sangre de Iquitos.
@@ -71,22 +72,22 @@ export default function Footer() {
           <div>
             <h4 style={{
               fontSize: '1.15rem',
-              color: 'var(--color-wine-red)',
+              color: '#FFFFFF',
               fontWeight: 800,
               marginBottom: '16px'
             }}>
               Contacto
             </h4>
 
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '0.94rem', color: 'var(--color-text)' }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '0.94rem', color: 'var(--color-beige)' }}>
               <p>
-                <strong>Correo:</strong> contacto@bloodproject.org
+                <strong style={{ color: '#FFFFFF' }}>Correo:</strong> contacto@bloodproject.org
               </p>
               <p>
-                <strong>Teléfono:</strong> +51 965 123 456
+                <strong style={{ color: '#FFFFFF' }}>Teléfono:</strong> +51 965 123 456
               </p>
               <p>
-                <strong>Dirección:</strong> Iquitos, Loreto, Perú
+                <strong style={{ color: '#FFFFFF' }}>Dirección:</strong> Iquitos, Loreto, Perú
               </p>
             </div>
           </div>
@@ -95,7 +96,7 @@ export default function Footer() {
           <div>
             <h4 style={{
               fontSize: '1.15rem',
-              color: 'var(--color-wine-red)',
+              color: '#FFFFFF',
               fontWeight: 800,
               marginBottom: '16px'
             }}>
@@ -111,12 +112,12 @@ export default function Footer() {
                   width: '46px',
                   height: '46px',
                   borderRadius: '50%',
-                  backgroundColor: 'var(--color-beige-light)',
-                  border: '1.5px solid var(--color-wine-red)',
+                  backgroundColor: 'rgba(255, 255, 255, 0.1)',
+                  border: '1.5px solid rgba(255, 255, 255, 0.4)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: 'var(--color-wine-red)',
+                  color: '#FFFFFF',
                   transition: 'all 0.25s ease'
                 }}
                 aria-label="Facebook"
@@ -133,12 +134,12 @@ export default function Footer() {
                   width: '46px',
                   height: '46px',
                   borderRadius: '50%',
-                  backgroundColor: 'var(--color-beige-light)',
-                  border: '1.5px solid var(--color-wine-red)',
+                  backgroundColor: 'rgba(255, 255, 255, 0.1)',
+                  border: '1.5px solid rgba(255, 255, 255, 0.4)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: 'var(--color-wine-red)',
+                  color: '#FFFFFF',
                   transition: 'all 0.25s ease'
                 }}
                 aria-label="Instagram"
@@ -157,12 +158,12 @@ export default function Footer() {
                   width: '46px',
                   height: '46px',
                   borderRadius: '50%',
-                  backgroundColor: 'var(--color-beige-light)',
-                  border: '1.5px solid var(--color-wine-red)',
+                  backgroundColor: 'rgba(255, 255, 255, 0.1)',
+                  border: '1.5px solid rgba(255, 255, 255, 0.4)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: 'var(--color-wine-red)',
+                  color: '#FFFFFF',
                   transition: 'all 0.25s ease'
                 }}
                 aria-label="WhatsApp"
@@ -201,7 +202,7 @@ export default function Footer() {
           <div style={{
             fontSize: '1.1rem',
             fontWeight: 800,
-            color: 'var(--color-wine-red)',
+            color: '#FFFFFF',
             letterSpacing: '0.02em'
           }}>
             Desarrollado por el grupo AELORIA
@@ -209,15 +210,15 @@ export default function Footer() {
 
           <div style={{
             fontSize: '0.98rem',
-            color: 'var(--color-black)',
+            color: 'var(--color-beige)',
             fontWeight: 600
           }}>
-            Proyecto creado por <span style={{ color: 'var(--color-blood-red)', fontWeight: 800 }}>Jayla Lozano</span> y <span style={{ color: 'var(--color-blood-red)', fontWeight: 800 }}>Neici Muñoz</span>
+            Proyecto creado por <span style={{ color: '#FF5C65', fontWeight: 800 }}>Jayla Lozano</span> y <span style={{ color: '#FF5C65', fontWeight: 800 }}>Neici Muñoz</span>
           </div>
 
           <div style={{
             fontSize: '0.82rem',
-            color: 'var(--color-text-muted)',
+            color: 'rgba(245, 238, 221, 0.65)',
             marginTop: '6px'
           }}>
             © {new Date().getFullYear()} Blood Project: Aeloria. Todos los derechos reservados.

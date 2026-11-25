@@ -15,24 +15,24 @@ export default function DonationProcess() {
           </p>
         </div>
 
-        {/* Diagrama de proceso con círculos numerados 1, 2, 3, 4 conectados por línea (como en el wireframe) */}
+        {/* Diagrama de proceso con círculos numerados 1, 2, 3, 4 conectados por línea */}
         <div style={{
           position: 'relative',
           margin: '40px 0 60px 0'
         }}>
-          {/* Línea horizontal conectora (en pantallas grandes) */}
+          {/* Línea horizontal conectora en blanco translúcido */}
           <div style={{
             position: 'absolute',
             top: '40px',
             left: '12%',
             right: '12%',
             height: '4px',
-            backgroundColor: 'var(--color-border)',
+            backgroundColor: 'rgba(255, 255, 255, 0.25)',
             zIndex: 1,
             display: 'block'
           }} />
 
-          {/* Grid de los 4 pasos */}
+          {/* Grid de los 4 pasos dentro de tarjetas blancas elevadas */}
           <div style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
@@ -43,37 +43,39 @@ export default function DonationProcess() {
             {DONATION_STEPS.map((step) => (
               <div 
                 key={step.step}
+                className="card-white"
                 style={{
                   display: 'flex',
                   flexDirection: 'column',
                   alignItems: 'center',
-                  textAlign: 'center'
+                  textAlign: 'center',
+                  padding: '30px 20px',
+                  borderRadius: '24px'
                 }}
               >
-                {/* Círculo con número 1, 2, 3, 4 (exacto como en el wireframe) */}
+                {/* Círculo con número 1, 2, 3, 4 */}
                 <div style={{
-                  width: '80px',
-                  height: '80px',
+                  width: '74px',
+                  height: '74px',
                   borderRadius: '50%',
-                  backgroundColor: 'var(--color-white)',
-                  border: '3px solid var(--color-wine-red)',
+                  background: 'linear-gradient(135deg, #C1272D 0%, #5C0A1A 100%)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  fontSize: '1.8rem',
+                  fontSize: '1.7rem',
                   fontWeight: 900,
-                  color: 'var(--color-wine-red)',
-                  marginBottom: '20px',
-                  boxShadow: 'var(--shadow-md)',
+                  color: '#FFFFFF',
+                  marginBottom: '18px',
+                  boxShadow: '0 6px 18px rgba(193, 39, 45, 0.35)',
                   fontFamily: 'var(--font-display)',
-                  transition: 'all 0.3s ease'
+                  border: '3px solid #FFFFFF'
                 }}>
                   {step.step}
                 </div>
 
-                {/* Título del paso según wireframe */}
+                {/* Título del paso */}
                 <h3 style={{
-                  fontSize: '1.35rem',
+                  fontSize: '1.3rem',
                   color: 'var(--color-wine-red)',
                   fontWeight: 800,
                   marginBottom: '6px'
@@ -94,10 +96,11 @@ export default function DonationProcess() {
                 {/* Explicación detallada */}
                 <p style={{
                   fontSize: '0.88rem',
-                  color: 'var(--color-text-muted)',
+                  color: '#333333',
                   lineHeight: 1.5,
                   maxWidth: '240px',
-                  marginBottom: '14px'
+                  marginBottom: '14px',
+                  flexGrow: 1
                 }}>
                   {step.fullDesc}
                 </p>
@@ -105,11 +108,12 @@ export default function DonationProcess() {
                 {/* Badge de tiempo */}
                 <span style={{
                   fontSize: '0.8rem',
-                  backgroundColor: 'var(--color-beige)',
+                  backgroundColor: 'var(--color-beige-light)',
                   color: 'var(--color-wine-red)',
                   padding: '4px 12px',
                   borderRadius: '9999px',
-                  fontWeight: 600
+                  fontWeight: 700,
+                  border: '1px solid var(--color-border)'
                 }}>
                   ⏱️ {step.time}
                 </span>
@@ -119,13 +123,11 @@ export default function DonationProcess() {
         </div>
 
         {/* Sección de Llamado a la Acción según Wireframe (Sección 7) */}
-        <div style={{
-          backgroundColor: 'var(--color-beige)',
-          borderRadius: '24px',
+        <div className="card-white" style={{
+          borderRadius: '28px',
           padding: '54px 32px',
           textAlign: 'center',
-          border: '1px solid var(--color-border)',
-          boxShadow: 'var(--shadow-card)'
+          boxShadow: '0 20px 50px rgba(0, 0, 0, 0.5)'
         }}>
           <h2 style={{
             fontSize: 'clamp(1.8rem, 4vw, 2.8rem)',
@@ -138,7 +140,7 @@ export default function DonationProcess() {
           </h2>
           <p style={{
             fontSize: '1.15rem',
-            color: 'var(--color-text)',
+            color: '#333333',
             maxWidth: '620px',
             margin: '0 auto 32px auto',
             lineHeight: 1.6

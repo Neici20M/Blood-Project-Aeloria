@@ -3,20 +3,19 @@ import React from 'react'
 export default function Hero({ onOpenDonorModal }) {
   return (
     <section id="inicio" style={{
-      paddingTop: '130px',
+      paddingTop: '140px',
       paddingBottom: '90px',
-      backgroundColor: 'var(--color-beige-light)',
       position: 'relative',
       overflow: 'hidden'
     }}>
-      {/* Fondo decorativo con ondas biológicas suaves */}
+      {/* Fondo decorativo con ondas biológicas y halos de luz */}
       <div style={{
         position: 'absolute',
         top: '-10%',
         right: '-5%',
-        width: '500px',
-        height: '500px',
-        background: 'radial-gradient(circle, rgba(193, 39, 45, 0.08) 0%, rgba(245, 238, 221, 0) 70%)',
+        width: '550px',
+        height: '550px',
+        background: 'radial-gradient(circle, rgba(229, 37, 45, 0.22) 0%, rgba(92, 10, 26, 0) 70%)',
         borderRadius: '50%',
         pointerEvents: 'none'
       }} />
@@ -25,7 +24,9 @@ export default function Hero({ onOpenDonorModal }) {
         display: 'grid',
         gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
         gap: '48px',
-        alignItems: 'center'
+        alignItems: 'center',
+        position: 'relative',
+        zIndex: 2
       }}>
         
         {/* Columna Izquierda: Textos y Acciones */}
@@ -35,32 +36,35 @@ export default function Hero({ onOpenDonorModal }) {
             display: 'inline-flex',
             alignItems: 'center',
             gap: '8px',
-            backgroundColor: 'rgba(193, 39, 45, 0.12)',
-            color: 'var(--color-blood-red)',
-            padding: '6px 16px',
+            backgroundColor: 'rgba(255, 255, 255, 0.14)',
+            color: 'var(--color-beige)',
+            padding: '6px 18px',
             borderRadius: '9999px',
-            fontWeight: 700,
+            fontWeight: 800,
             fontSize: '0.86rem',
             marginBottom: '20px',
-            letterSpacing: '0.04em'
+            letterSpacing: '0.04em',
+            border: '1px solid rgba(255, 255, 255, 0.25)',
+            backdropFilter: 'blur(6px)'
           }}>
             <span style={{
               width: '8px',
               height: '8px',
               borderRadius: '50%',
-              backgroundColor: 'var(--color-blood-red)',
-              display: 'inline-block'
+              backgroundColor: '#FF3841',
+              display: 'inline-block',
+              boxShadow: '0 0 8px #FF3841'
             }} />
             INICIATIVA HUMANITARIA Y CIENTÍFICA
           </div>
 
-          {/* TÍTULO GRANDE: Blood project: Aeloria */}
+          {/* TÍTULO: Blood project: Aeloria */}
           <h2 style={{
             fontSize: '1.25rem',
             fontWeight: 800,
             textTransform: 'uppercase',
             letterSpacing: '0.1em',
-            color: 'var(--color-wine-red)',
+            color: 'var(--color-beige)',
             marginBottom: '10px'
           }}>
             Blood Project: Aeloria
@@ -70,10 +74,11 @@ export default function Hero({ onOpenDonorModal }) {
           <h1 style={{
             fontSize: 'clamp(2.5rem, 5vw, 3.8rem)',
             fontWeight: 900,
-            color: 'var(--color-blood-red)',
+            color: '#FFFFFF',
             lineHeight: 1.1,
             letterSpacing: '-0.03em',
-            marginBottom: '22px'
+            marginBottom: '22px',
+            textShadow: '0 4px 16px rgba(0, 0, 0, 0.4)'
           }}>
             DONAR SANGRE ES SALVAR VIDAS
           </h1>
@@ -81,15 +86,15 @@ export default function Hero({ onOpenDonorModal }) {
           {/* FRASE MOTIVADORA BREVE DEL WIREFRAME */}
           <p style={{
             fontSize: '1.2rem',
-            color: 'var(--color-text)',
+            color: 'var(--color-beige)',
             lineHeight: 1.6,
             maxWidth: '540px',
             marginBottom: '36px'
           }}>
-            Una frase motivadora breve: <strong style={{ color: 'var(--color-wine-red)' }}>tu gesto solidario</strong> le da una nueva oportunidad a quien más lo necesita en los hospitales de nuestra región.
+            Una frase motivadora breve: <strong style={{ color: '#FFFFFF' }}>tu gesto solidario</strong> le da una nueva oportunidad a quien más lo necesita en los hospitales de nuestra región.
           </p>
 
-          {/* BOTONES PRINCIPALES: "Quiero ser donante" (abre el globo de registro) y "Desmentir mitos" */}
+          {/* BOTONES PRINCIPALES: "Quiero ser donante" y "Desmentir mitos" */}
           <div style={{
             display: 'flex',
             flexWrap: 'wrap',
@@ -139,21 +144,21 @@ export default function Hero({ onOpenDonorModal }) {
             alignItems: 'center',
             gap: '24px',
             paddingTop: '24px',
-            borderTop: '1px solid var(--color-border)'
+            borderTop: '1px solid rgba(255, 255, 255, 0.15)'
           }}>
             <div>
-              <span style={{ display: 'block', fontSize: '1.6rem', fontWeight: 800, color: 'var(--color-blood-red)' }}>450 ml</span>
-              <span style={{ fontSize: '0.85rem', color: 'var(--color-text-muted)', fontWeight: 600 }}>Solo 10 minutos</span>
+              <span style={{ display: 'block', fontSize: '1.6rem', fontWeight: 900, color: '#FFFFFF' }}>450 ml</span>
+              <span style={{ fontSize: '0.85rem', color: 'var(--color-beige)', fontWeight: 600 }}>Solo 10 minutos</span>
             </div>
-            <div style={{ width: '1px', height: '36px', backgroundColor: 'var(--color-border)' }} />
+            <div style={{ width: '1px', height: '36px', backgroundColor: 'rgba(255, 255, 255, 0.2)' }} />
             <div>
-              <span style={{ display: 'block', fontSize: '1.6rem', fontWeight: 800, color: 'var(--color-wine-red)' }}>3 Vidas</span>
-              <span style={{ fontSize: '0.85rem', color: 'var(--color-text-muted)', fontWeight: 600 }}>Salvas por donación</span>
+              <span style={{ display: 'block', fontSize: '1.6rem', fontWeight: 900, color: 'var(--color-beige)' }}>3 Vidas</span>
+              <span style={{ fontSize: '0.85rem', color: 'var(--color-beige)', fontWeight: 600 }}>Salvas por donación</span>
             </div>
-            <div style={{ width: '1px', height: '36px', backgroundColor: 'var(--color-border)' }} />
+            <div style={{ width: '1px', height: '36px', backgroundColor: 'rgba(255, 255, 255, 0.2)' }} />
             <div>
-              <span style={{ display: 'block', fontSize: '1.6rem', fontWeight: 800, color: 'var(--color-blood-red)' }}>100%</span>
-              <span style={{ fontSize: '0.85rem', color: 'var(--color-text-muted)', fontWeight: 600 }}>Seguro y estéril</span>
+              <span style={{ display: 'block', fontSize: '1.6rem', fontWeight: 900, color: '#FFFFFF' }}>100%</span>
+              <span style={{ fontSize: '0.85rem', color: 'var(--color-beige)', fontWeight: 600 }}>Seguro y estéril</span>
             </div>
           </div>
         </div>
@@ -171,8 +176,8 @@ export default function Hero({ onOpenDonorModal }) {
             maxWidth: '480px',
             padding: '36px 28px',
             borderRadius: '32px',
-            border: '2px solid rgba(193, 39, 45, 0.2)',
-            boxShadow: '0 24px 50px rgba(92, 10, 26, 0.15)',
+            border: '2px solid rgba(255, 255, 255, 0.7)',
+            boxShadow: '0 24px 50px rgba(0, 0, 0, 0.5)',
             background: 'linear-gradient(180deg, #FFFFFF 0%, #FAF6EE 100%)',
             textAlign: 'center',
             position: 'relative'

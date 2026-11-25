@@ -14,10 +14,10 @@ export default function Navbar({ onOpenDonorModal }) {
 
   return (
     <header className="navbar-fixed" style={{
-      boxShadow: scrolled ? '0 4px 20px rgba(92, 10, 26, 0.08)' : 'none',
-      borderBottom: '1px solid var(--color-border)',
+      boxShadow: scrolled ? '0 6px 24px rgba(0, 0, 0, 0.45)' : 'none',
+      borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
       transition: 'all 0.3s ease',
-      backgroundColor: scrolled ? 'rgba(255, 255, 255, 0.98)' : 'rgba(250, 246, 238, 0.94)'
+      backgroundColor: scrolled ? 'rgba(38, 2, 7, 0.96)' : 'rgba(50, 4, 10, 0.92)'
     }}>
       <div className="container nav-container" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '80px' }}>
         
@@ -31,7 +31,7 @@ export default function Navbar({ onOpenDonorModal }) {
               height: '52px',
               objectFit: 'contain',
               borderRadius: '10px',
-              filter: 'drop-shadow(0 4px 8px rgba(193, 39, 45, 0.25))'
+              filter: 'drop-shadow(0 4px 8px rgba(229, 37, 45, 0.4))'
             }}
           />
           <div style={{ display: 'flex', flexDirection: 'column' }}>
@@ -40,7 +40,7 @@ export default function Navbar({ onOpenDonorModal }) {
               fontWeight: 800,
               fontSize: '1.25rem',
               letterSpacing: '0.04em',
-              color: 'var(--color-wine-red)',
+              color: '#FFFFFF',
               lineHeight: 1
             }}>
               BLOOD PROJECT
@@ -48,7 +48,7 @@ export default function Navbar({ onOpenDonorModal }) {
             <span style={{
               fontSize: '0.72rem',
               fontWeight: 700,
-              color: 'var(--color-blood-red)',
+              color: 'var(--color-beige)',
               letterSpacing: '0.12em',
               textTransform: 'uppercase'
             }}>
@@ -57,7 +57,7 @@ export default function Navbar({ onOpenDonorModal }) {
           </div>
         </a>
 
-        {/* Enlaces de navegación limpios */}
+        {/* Enlaces de navegación limpios con texto blanco */}
         <nav style={{ display: 'flex', alignItems: 'center' }}>
           <ul className="nav-links" style={{ display: 'flex', listStyle: 'none', gap: '26px', margin: 0, padding: 0 }}>
             <li><a href="#inicio" className="nav-link">Inicio</a></li>
@@ -79,7 +79,7 @@ export default function Navbar({ onOpenDonorModal }) {
             background: 'transparent',
             border: 'none',
             padding: '8px',
-            color: 'var(--color-wine-red)',
+            color: '#FFFFFF',
             cursor: 'pointer'
           }}
           className="mobile-toggle-btn"
@@ -95,22 +95,22 @@ export default function Navbar({ onOpenDonorModal }) {
         </button>
       </div>
 
-      {/* Menú desplegable móvil */}
+      {/* Menú desplegable móvil en tema rojo oscuro */}
       {mobileMenuOpen && (
         <div style={{
-          backgroundColor: '#FFFFFF',
-          borderBottom: '2px solid var(--color-wine-red)',
+          backgroundColor: '#260207',
+          borderBottom: '2px solid var(--color-blood-red)',
           padding: '20px 24px',
-          boxShadow: '0 10px 25px rgba(0,0,0,0.1)'
+          boxShadow: '0 10px 25px rgba(0,0,0,0.5)'
         }}>
           <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '14px', margin: 0, padding: 0 }}>
-            <li><a href="#inicio" onClick={() => setMobileMenuOpen(false)} style={{ color: 'var(--color-wine-red)', fontWeight: 700 }}>Inicio</a></li>
-            <li><a href="#sobre-nosotros" onClick={() => setMobileMenuOpen(false)}>Sobre nosotros</a></li>
-            <li><a href="#problematica-e-importancia" onClick={() => setMobileMenuOpen(false)}>Problemática e Importancia</a></li>
-            <li><a href="#mitos" onClick={() => setMobileMenuOpen(false)}>Mitos vs Verdad</a></li>
-            <li><a href="#requisitos" onClick={() => setMobileMenuOpen(false)}>Requisitos</a></li>
-            <li><a href="#proceso" onClick={() => setMobileMenuOpen(false)}>Proceso</a></li>
-            <li><a href="#calculadora" onClick={() => setMobileMenuOpen(false)}>Calculadora</a></li>
+            <li><a href="#inicio" onClick={() => setMobileMenuOpen(false)} style={{ color: '#FFFFFF', fontWeight: 700 }}>Inicio</a></li>
+            <li><a href="#sobre-nosotros" onClick={() => setMobileMenuOpen(false)} style={{ color: 'var(--color-beige)' }}>Sobre nosotros</a></li>
+            <li><a href="#problematica-e-importancia" onClick={() => setMobileMenuOpen(false)} style={{ color: 'var(--color-beige)' }}>Problemática e Importancia</a></li>
+            <li><a href="#mitos" onClick={() => setMobileMenuOpen(false)} style={{ color: 'var(--color-beige)' }}>Mitos vs Verdad</a></li>
+            <li><a href="#requisitos" onClick={() => setMobileMenuOpen(false)} style={{ color: 'var(--color-beige)' }}>Requisitos</a></li>
+            <li><a href="#proceso" onClick={() => setMobileMenuOpen(false)} style={{ color: 'var(--color-beige)' }}>Proceso</a></li>
+            <li><a href="#calculadora" onClick={() => setMobileMenuOpen(false)} style={{ color: 'var(--color-beige)' }}>Calculadora</a></li>
             <li>
               <button 
                 type="button" 
@@ -119,7 +119,7 @@ export default function Navbar({ onOpenDonorModal }) {
                   background: 'none',
                   border: 'none',
                   padding: 0,
-                  color: 'var(--color-blood-red)',
+                  color: '#FF6B72',
                   fontWeight: 700,
                   fontSize: '1rem',
                   cursor: 'pointer',

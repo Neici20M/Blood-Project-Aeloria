@@ -23,18 +23,14 @@ export default function AboutUs() {
           alignItems: 'center'
         }}>
 
-          {/* Columna Izquierda: Imagen del Equipo (según wireframe) */}
-          <div style={{
-            position: 'relative',
+          {/* Columna Izquierda: Tarjeta del Equipo */}
+          <div className="card-white" style={{
             borderRadius: '24px',
-            overflow: 'hidden',
-            border: '2px solid var(--color-border)',
-            boxShadow: 'var(--shadow-card)',
-            backgroundColor: 'var(--color-beige-light)',
-            padding: '24px'
+            padding: '24px',
+            textAlign: 'center'
           }}>
             <div style={{
-              minHeight: '300px',
+              minHeight: '290px',
               borderRadius: '18px',
               background: 'linear-gradient(135deg, rgba(193, 39, 45, 0.08) 0%, rgba(92, 10, 26, 0.15) 100%)',
               border: '2px dashed var(--color-border)',
@@ -42,7 +38,6 @@ export default function AboutUs() {
               flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
-              textAlign: 'center',
               padding: '32px'
             }}>
               {/* Ilustración de equipo y solidaridad */}
@@ -66,10 +61,10 @@ export default function AboutUs() {
                 </svg>
               </div>
 
-              <h4 style={{ color: 'var(--color-wine-red)', fontSize: '1.25rem', marginBottom: '8px' }}>
+              <h4 style={{ color: 'var(--color-wine-red)', fontSize: '1.3rem', marginBottom: '8px' }}>
                 Equipo AELORIA
               </h4>
-              <p style={{ color: 'var(--color-text-muted)', fontSize: '0.95rem', maxWidth: '340px' }}>
+              <p style={{ color: 'var(--color-black)', fontSize: '0.96rem', maxWidth: '340px' }}>
                 Liderado por <strong style={{ color: 'var(--color-blood-red)' }}>Jayla Lozano</strong> y <strong style={{ color: 'var(--color-blood-red)' }}>Neici Muñoz</strong>, comprometidas con transformar la salud pública en Iquitos.
               </p>
 
@@ -80,9 +75,9 @@ export default function AboutUs() {
                 flexWrap: 'wrap',
                 justifyContent: 'center'
               }}>
-                <span style={{ fontSize: '0.8rem', background: 'var(--color-white)', padding: '4px 12px', borderRadius: '12px', fontWeight: 600 }}>🎓 Científico</span>
-                <span style={{ fontSize: '0.8rem', background: 'var(--color-white)', padding: '4px 12px', borderRadius: '12px', fontWeight: 600 }}>❤️ Emotivo</span>
-                <span style={{ fontSize: '0.8rem', background: 'var(--color-white)', padding: '4px 12px', borderRadius: '12px', fontWeight: 600 }}>🌴 Iquitos, Perú</span>
+                <span style={{ fontSize: '0.8rem', background: 'var(--color-white)', padding: '5px 12px', borderRadius: '12px', fontWeight: 700, color: 'var(--color-black)', boxShadow: '0 2px 6px rgba(0,0,0,0.1)' }}>🎓 Científico</span>
+                <span style={{ fontSize: '0.8rem', background: 'var(--color-white)', padding: '5px 12px', borderRadius: '12px', fontWeight: 700, color: 'var(--color-black)', boxShadow: '0 2px 6px rgba(0,0,0,0.1)' }}>❤️ Emotivo</span>
+                <span style={{ fontSize: '0.8rem', background: 'var(--color-white)', padding: '5px 12px', borderRadius: '12px', fontWeight: 700, color: 'var(--color-black)', boxShadow: '0 2px 6px rgba(0,0,0,0.1)' }}>🌴 Iquitos, Perú</span>
               </div>
             </div>
           </div>
@@ -90,25 +85,26 @@ export default function AboutUs() {
           {/* Columna Derecha: Texto del Wireframe y Botón "CONOCER MÁS" */}
           <div>
             <div style={{
-              backgroundColor: 'var(--color-beige)',
-              borderLeft: '5px solid var(--color-blood-red)',
-              padding: '24px 28px',
-              borderRadius: '0 18px 18px 0',
-              marginBottom: '26px'
+              backgroundColor: '#FFFFFF',
+              borderLeft: '6px solid var(--color-blood-red)',
+              padding: '26px 30px',
+              borderRadius: '0 20px 20px 0',
+              marginBottom: '26px',
+              boxShadow: '0 10px 28px rgba(0, 0, 0, 0.35)'
             }}>
               <p style={{
                 fontSize: '1.22rem',
                 lineHeight: 1.7,
                 color: 'var(--color-black)',
-                fontWeight: 500
+                fontWeight: 600
               }}>
                 <strong>Blood Project</strong> es una iniciativa de <strong>AELORIA</strong> que promueve la donación voluntaria de sangre. Nuestro compromiso es informar, sensibilizar y unir a la comunidad para salvar vidas.
               </p>
             </div>
 
             <p style={{
-              fontSize: '1.02rem',
-              color: 'var(--color-text-muted)',
+              fontSize: '1.05rem',
+              color: 'var(--color-beige)',
               lineHeight: 1.7,
               marginBottom: '28px'
             }}>
@@ -150,19 +146,21 @@ export default function AboutUs() {
             {showDetails && (
               <div style={{
                 marginTop: '28px',
-                padding: '24px',
-                backgroundColor: 'var(--color-beige-light)',
-                borderRadius: '18px',
-                border: '1px solid var(--color-border)',
+                padding: '26px',
+                backgroundColor: '#FFFFFF',
+                color: '#111111',
+                borderRadius: '20px',
+                border: '2px solid rgba(255, 255, 255, 0.8)',
+                boxShadow: '0 12px 30px rgba(0, 0, 0, 0.45)',
                 animation: 'floatGentle 0.4s ease'
               }}>
-                <h4 style={{ color: 'var(--color-wine-red)', marginBottom: '12px', fontSize: '1.15rem' }}>
+                <h4 style={{ color: 'var(--color-wine-red)', marginBottom: '10px', fontSize: '1.2rem', fontWeight: 800 }}>
                   Nuestra Misión y Visión
                 </h4>
-                <p style={{ fontSize: '0.94rem', color: 'var(--color-text)', marginBottom: '10px' }}>
+                <p style={{ fontSize: '0.96rem', color: '#222222', marginBottom: '10px' }}>
                   <strong>Misión:</strong> Fomentar una cultura sólida de donación voluntaria recurrente y no remunerada en Iquitos, garantizando abastecimiento seguro en bancos de sangre locales.
                 </p>
-                <p style={{ fontSize: '0.94rem', color: 'var(--color-text)' }}>
+                <p style={{ fontSize: '0.96rem', color: '#222222' }}>
                   <strong>Visión:</strong> Ser el movimiento juvenil y científico referente en la región Loreto que logre alcanzar la meta de 0 muertes maternas e infantiles por falta de sangre en los hospitales públicos.
                 </p>
               </div>

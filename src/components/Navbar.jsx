@@ -60,9 +60,9 @@ export default function Navbar({ onOpenDonorModal }) {
           </div>
         </a>
 
-        {/* Enlaces de navegación tipo wireframe */}
+        {/* Enlaces de navegación limpios (sin botón al lado ni sedes) */}
         <nav style={{ display: 'flex', alignItems: 'center' }}>
-          <ul className="nav-links" style={{ display: 'flex', listStyle: 'none', gap: '22px', margin: 0, padding: 0 }}>
+          <ul className="nav-links" style={{ display: 'flex', listStyle: 'none', gap: '26px', margin: 0, padding: 0 }}>
             <li><a href="#inicio" className="nav-link">Inicio</a></li>
             <li><a href="#sobre-nosotros" className="nav-link">Sobre nosotros</a></li>
             <li><a href="#problematica-e-importancia" className="nav-link">Problemática e Importancia</a></li>
@@ -70,54 +70,32 @@ export default function Navbar({ onOpenDonorModal }) {
             <li><a href="#requisitos" className="nav-link">Requisitos</a></li>
             <li><a href="#proceso" className="nav-link">Proceso</a></li>
             <li><a href="#calculadora" className="nav-link">Calculadora</a></li>
-            <li><a href="#sedes" className="nav-link">Sedes Iquitos</a></li>
           </ul>
         </nav>
 
-        {/* Botón CTA Quiero Donar (Abre el Globo de Registro) */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-          <button 
-            type="button"
-            onClick={onOpenDonorModal}
-            className="btn-primary" 
-            style={{ 
-              padding: '10px 22px', 
-              fontSize: '0.92rem',
-              borderRadius: '9999px',
-              border: 'none',
-              cursor: 'pointer'
-            }}
-          >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
-            </svg>
-            Quiero Donar
-          </button>
-
-          {/* Toggle móvil */}
-          <button 
-            type="button"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            style={{
-              display: 'none',
-              background: 'transparent',
-              border: 'none',
-              padding: '8px',
-              color: 'var(--color-wine-red)',
-              cursor: 'pointer'
-            }}
-            className="mobile-toggle-btn"
-            aria-label="Abrir menú"
-          >
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
-              {mobileMenuOpen ? (
-                <path d="M18 6L6 18M6 6l12 12"/>
-              ) : (
-                <path d="M4 6h16M4 12h16M4 18h16"/>
-              )}
-            </svg>
-          </button>
-        </div>
+        {/* Toggle móvil para pantallas pequeñas */}
+        <button 
+          type="button"
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          style={{
+            display: 'none',
+            background: 'transparent',
+            border: 'none',
+            padding: '8px',
+            color: 'var(--color-wine-red)',
+            cursor: 'pointer'
+          }}
+          className="mobile-toggle-btn"
+          aria-label="Abrir menú"
+        >
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
+            {mobileMenuOpen ? (
+              <path d="M18 6L6 18M6 6l12 12"/>
+            ) : (
+              <path d="M4 6h16M4 12h16M4 18h16"/>
+            )}
+          </svg>
+        </button>
       </div>
 
       {/* Menú desplegable móvil */}
@@ -136,7 +114,6 @@ export default function Navbar({ onOpenDonorModal }) {
             <li><a href="#requisitos" onClick={() => setMobileMenuOpen(false)}>Requisitos</a></li>
             <li><a href="#proceso" onClick={() => setMobileMenuOpen(false)}>Proceso</a></li>
             <li><a href="#calculadora" onClick={() => setMobileMenuOpen(false)}>Calculadora</a></li>
-            <li><a href="#sedes" onClick={() => setMobileMenuOpen(false)}>Sedes Iquitos</a></li>
             <li>
               <button 
                 type="button" 

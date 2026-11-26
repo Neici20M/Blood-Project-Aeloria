@@ -144,41 +144,51 @@ export default function Requirements() {
             </div>
           </div>
 
-          {/* Columna Derecha: Imagen/Ilustración según wireframe */}
+          {/* Columna Derecha: Tarjeta de Evaluación Segura con la imagen de fondo y texto centrado */}
           <div style={{
-            backgroundColor: 'var(--color-white)',
-            borderRadius: '24px',
-            padding: '36px',
-            border: '2px solid var(--color-border)',
-            boxShadow: 'var(--shadow-card)',
-            textAlign: 'center'
+            position: 'relative',
+            backgroundImage: "url('/evaluacion-segura-bg.jpg')",
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            backgroundRepeat: 'no-repeat',
+            backgroundColor: '#FFFFFF',
+            borderRadius: '26px',
+            padding: '44px 28px',
+            border: '2px solid rgba(193, 39, 45, 0.25)',
+            boxShadow: '0 16px 40px rgba(0, 0, 0, 0.4)',
+            minHeight: '520px',
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            justifyContent: 'center',
+            textAlign: 'center',
+            overflow: 'hidden'
           }}>
+            {/* Contenido en el medio de la tarjeta */}
             <div style={{
-              width: '100%',
-              minHeight: '260px',
-              backgroundColor: 'var(--color-beige-light)',
-              borderRadius: '18px',
-              border: '2px dashed var(--color-border)',
+              position: 'relative',
+              zIndex: 2,
               display: 'flex',
               flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
-              padding: '24px',
-              marginBottom: '24px'
+              width: '100%',
+              maxWidth: '360px'
             }}>
               <div style={{
-                width: '76px',
-                height: '76px',
+                width: '68px',
+                height: '68px',
                 borderRadius: '50%',
-                backgroundColor: 'var(--color-white)',
+                backgroundColor: '#FFFFFF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                boxShadow: 'var(--shadow-md)',
-                color: 'var(--color-blood-red)',
-                marginBottom: '16px'
+                boxShadow: '0 8px 22px rgba(193, 39, 45, 0.25)',
+                color: '#C1272D',
+                marginBottom: '16px',
+                border: '2px solid rgba(193, 39, 45, 0.2)'
               }}>
-                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
                   <polyline points="14 2 14 8 20 8"/>
                   <line x1="16" y1="13" x2="8" y2="13"/>
@@ -187,17 +197,70 @@ export default function Requirements() {
                 </svg>
               </div>
 
-              <h4 style={{ color: 'var(--color-wine-red)', fontSize: '1.25rem', marginBottom: '8px' }}>
+              <h4 style={{
+                color: '#111111',
+                fontSize: '1.65rem',
+                fontWeight: 900,
+                marginBottom: '12px',
+                letterSpacing: '-0.02em',
+                lineHeight: 1.2
+              }}>
                 Evaluación Segura y Personal
               </h4>
-              <p style={{ color: 'var(--color-text-muted)', fontSize: '0.92rem', maxWidth: '320px', lineHeight: 1.5 }}>
-                No te preocupes si tienes dudas: antes de cada extracción médica, un doctor del banco de sangre te realizará una entrevista confidencial para garantizar tu bienestar.
-              </p>
-            </div>
 
-            <a href="#formulario" className="btn-primary" style={{ width: '100%', borderRadius: '9999px' }}>
-              Confirmar mi Asistencia como Donante
-            </a>
+              <p style={{
+                color: '#111111',
+                fontSize: '0.98rem',
+                lineHeight: 1.6,
+                fontWeight: 600,
+                marginBottom: '20px'
+              }}>
+                No te preocupes si tienes dudas: antes de cada extracción médica, un doctor del banco de sangre te realizará una entrevista confidencial y un chequeo preventivo gratuito para garantizar tu bienestar.
+              </p>
+
+              <div style={{
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '8px',
+                marginBottom: '24px',
+                textAlign: 'left',
+                width: '100%',
+                backgroundColor: 'rgba(255, 255, 255, 0.85)',
+                padding: '12px 16px',
+                borderRadius: '14px',
+                border: '1px solid rgba(0, 0, 0, 0.08)',
+                backdropFilter: 'blur(4px)'
+              }}>
+                <div style={{ fontSize: '0.86rem', color: '#111111', fontWeight: 700, display: 'flex', alignItems: 'center', gap: '8px' }}>
+                  <span style={{ color: '#15803D' }}>✓</span> Hemoglobina y signos vitales al instante
+                </div>
+                <div style={{ fontSize: '0.86rem', color: '#111111', fontWeight: 700, display: 'flex', alignItems: 'center', gap: '8px' }}>
+                  <span style={{ color: '#15803D' }}>✓</span> Entrevista clínica 100% confidencial
+                </div>
+                <div style={{ fontSize: '0.86rem', color: '#111111', fontWeight: 700, display: 'flex', alignItems: 'center', gap: '8px' }}>
+                  <span style={{ color: '#15803D' }}>✓</span> Material estéril y descartable
+                </div>
+              </div>
+
+              <a 
+                href="#formulario" 
+                className="btn-primary" 
+                style={{ 
+                  width: '100%', 
+                  borderRadius: '9999px',
+                  padding: '14px 28px',
+                  fontSize: '0.98rem',
+                  boxShadow: '0 8px 24px rgba(193, 39, 45, 0.45)',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: '8px',
+                  textDecoration: 'none'
+                }}
+              >
+                <span>📋</span> Ir al Registro de Donante
+              </a>
+            </div>
           </div>
 
         </div>

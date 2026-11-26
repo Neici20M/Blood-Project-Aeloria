@@ -87,12 +87,15 @@ export default function Footer() {
                 <strong style={{ color: '#FFFFFF' }}>Teléfono:</strong> +51 965 123 456
               </p>
               <p>
+                <strong style={{ color: '#FFFFFF' }}>TikTok:</strong> @bloodproject.aeloria
+              </p>
+              <p>
                 <strong style={{ color: '#FFFFFF' }}>Dirección:</strong> Iquitos, Loreto, Perú
               </p>
             </div>
           </div>
 
-          {/* Columna 3: Redes sociales según wireframe */}
+          {/* Columna 3: Redes sociales según wireframe con TikTok */}
           <div>
             <h4 style={{
               fontSize: '1.15rem',
@@ -103,8 +106,43 @@ export default function Footer() {
               Redes sociales
             </h4>
 
-            {/* 3 círculos según wireframe */}
-            <div style={{ display: 'flex', gap: '14px', marginBottom: '20px' }}>
+            {/* Círculos de redes sociales incluyendo TikTok */}
+            <div style={{ display: 'flex', gap: '12px', marginBottom: '18px', flexWrap: 'wrap' }}>
+              {/* TikTok */}
+              <a 
+                href="https://www.tiktok.com/@bloodproject.aeloria" 
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  width: '46px',
+                  height: '46px',
+                  borderRadius: '50%',
+                  backgroundColor: 'rgba(255, 255, 255, 0.12)',
+                  border: '1.5px solid rgba(255, 255, 255, 0.45)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  color: '#FFFFFF',
+                  transition: 'all 0.25s ease'
+                }}
+                aria-label="TikTok"
+                title="Síguenos en TikTok"
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = '#000000'
+                  e.currentTarget.style.borderColor = '#FF0050'
+                  e.currentTarget.style.transform = 'translateY(-3px)'
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.12)'
+                  e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.45)'
+                  e.currentTarget.style.transform = 'translateY(0)'
+                }}
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3 15.28 6.34 6.34 0 0 0 9.34 21.62a6.34 6.34 0 0 0 6.34-6.34V8.58a8.27 8.27 0 0 0 4.84 1.56v-3.45z"/>
+                </svg>
+              </a>
+
               {/* Facebook */}
               <a 
                 href="#redes" 
@@ -153,7 +191,9 @@ export default function Footer() {
 
               {/* WhatsApp */}
               <a 
-                href="#redes" 
+                href="https://wa.me/51965123456" 
+                target="_blank"
+                rel="noopener noreferrer"
                 style={{
                   width: '46px',
                   height: '46px',
@@ -171,6 +211,39 @@ export default function Footer() {
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M20.52 3.48A11.93 11.93 0 0 0 12.06 0C5.46 0 .09 5.37.09 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.9 11.9 0 0 0 5.83 1.51h.01c6.6 0 11.97-5.37 11.97-11.97 0-3.2-1.25-6.21-3.52-8.43z"/>
                 </svg>
+              </a>
+            </div>
+
+            {/* Acceso directo a TikTok */}
+            <div style={{ marginBottom: '18px' }}>
+              <a 
+                href="https://www.tiktok.com/@bloodproject.aeloria"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  color: '#FFFFFF',
+                  backgroundColor: 'rgba(255, 255, 255, 0.1)',
+                  padding: '6px 14px',
+                  borderRadius: '9999px',
+                  fontSize: '0.86rem',
+                  fontWeight: 700,
+                  border: '1px solid rgba(255, 255, 255, 0.3)',
+                  transition: 'all 0.25s ease'
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.2)'
+                  e.currentTarget.style.borderColor = '#FFFFFF'
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.1)'
+                  e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.3)'
+                }}
+              >
+                <span style={{ fontSize: '1rem' }}>🎵</span>
+                <span>TikTok: @bloodproject.aeloria</span>
               </a>
             </div>
 

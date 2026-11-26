@@ -4,6 +4,11 @@ import { SCIENTIFIC_STATS, DISEASES_DATA, BLOOD_COMPONENTS } from '../data/blood
 export default function ProblematicAndImportance({ onOpenDonorModal }) {
   const [selectedDisease, setSelectedDisease] = useState(0)
 
+  // Color Melón Claro oficial
+  const melonClaro = '#FFE2D1'
+  const melonSuave = '#FFDAC1'
+  const melonAcento = '#FFC5A8'
+
   return (
     <section id="problematica-e-importancia" className="section-beige" style={{ paddingTop: '80px', paddingBottom: '90px' }}>
       <div className="container">
@@ -173,30 +178,61 @@ export default function ProblematicAndImportance({ onOpenDonorModal }) {
         </div>
 
         {/* =========================================================================
-            PARTE 2: LA IMPORTANCIA DE DONAR (RESPUESTA VITAL A LA PROBLEMÁTICA)
+            PARTE 2: SECCIÓN "SOLUCIÓN Y SOLIDARIDAD" (LETRAS EN MELÓN CLARO)
            ========================================================================= */}
         <div style={{
-          backgroundColor: 'var(--color-white)',
+          background: 'linear-gradient(160deg, #2D0208 0%, #1E0105 100%)',
           borderRadius: '30px',
-          padding: '48px 36px',
-          border: '2px solid var(--color-border)',
-          boxShadow: 'var(--shadow-card)',
-          position: 'relative'
+          padding: '50px 36px',
+          border: '2px solid rgba(255, 226, 209, 0.25)',
+          boxShadow: '0 20px 50px rgba(0, 0, 0, 0.6)',
+          position: 'relative',
+          color: melonClaro
         }}>
           
           <div className="section-header" style={{ marginBottom: '40px' }}>
-            <div className="section-badge" style={{ backgroundColor: 'rgba(92, 10, 26, 0.09)', color: 'var(--color-wine-red)' }}>
+            <div style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '8px',
+              backgroundColor: 'rgba(255, 226, 209, 0.12)',
+              color: melonClaro,
+              padding: '6px 18px',
+              borderRadius: '9999px',
+              fontSize: '0.84rem',
+              fontWeight: 800,
+              letterSpacing: '0.08em',
+              textTransform: 'uppercase',
+              marginBottom: '14px',
+              border: '1px solid rgba(255, 226, 209, 0.35)',
+              backdropFilter: 'blur(6px)'
+            }}>
               SOLUCIÓN Y SOLIDARIDAD
             </div>
-            <h2 className="section-title" style={{ fontSize: '2.4rem' }}>
+
+            <h2 style={{
+              fontSize: '2.4rem',
+              color: melonClaro,
+              fontWeight: 900,
+              letterSpacing: '-0.02em',
+              marginBottom: '16px',
+              textShadow: '0 2px 12px rgba(0, 0, 0, 0.5)'
+            }}>
               LA IMPORTANCIA DE DONAR: CÓMO TU SANGRE TRANSFORMA LA REALIDAD
             </h2>
-            <p className="section-subtitle">
+
+            <p style={{
+              fontSize: '1.14rem',
+              color: melonSuave,
+              lineHeight: 1.7,
+              maxWidth: '750px',
+              margin: '0 auto'
+            }}>
               Frente a la escasez crítica en Iquitos, la donación voluntaria es el único puente hacia la supervivencia. Conoce el valor incalculable de tu generosidad:
             </p>
           </div>
 
-          {/* Las 3 Tarjetas del Wireframe: Salva vidas, Beneficios, Solidaridad */}
+          {/* Las 3 Tarjetas del Wireframe con letras en melón claro */}
           <div style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
@@ -206,93 +242,108 @@ export default function ProblematicAndImportance({ onOpenDonorModal }) {
             
             {/* 1. Salva vidas */}
             <div style={{
-              backgroundColor: 'var(--color-beige-light)',
+              backgroundColor: 'rgba(74, 6, 18, 0.65)',
               borderRadius: '20px',
               padding: '28px 24px',
-              border: '1px solid var(--color-border)',
+              border: '1.5px solid rgba(255, 226, 209, 0.22)',
+              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.35)',
               display: 'flex',
-              flexDirection: 'column'
+              flexDirection: 'column',
+              backdropFilter: 'blur(8px)'
             }}>
               <div style={{
                 width: '56px',
                 height: '56px',
                 borderRadius: '14px',
-                backgroundColor: 'rgba(193, 39, 45, 0.12)',
-                color: 'var(--color-blood-red)',
+                backgroundColor: 'rgba(255, 226, 209, 0.15)',
+                color: melonClaro,
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                marginBottom: '16px'
+                marginBottom: '16px',
+                border: '1px solid rgba(255, 226, 209, 0.3)'
               }}>
                 <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
                 </svg>
               </div>
-              <h4 style={{ fontSize: '1.25rem', color: 'var(--color-wine-red)', marginBottom: '8px' }}>
+
+              <h4 style={{ fontSize: '1.3rem', color: melonClaro, fontWeight: 800, marginBottom: '8px' }}>
                 Salva vidas
               </h4>
-              <p style={{ fontSize: '0.92rem', color: 'var(--color-text)', lineHeight: 1.55, flexGrow: 1 }}>
+
+              <p style={{ fontSize: '0.94rem', color: melonSuave, lineHeight: 1.6, flexGrow: 1 }}>
                 Texto breve sobre pacientes que necesitan sangre cada día: madres con complicaciones de parto, accidentados y niños con leucemia.
               </p>
-              <div style={{ marginTop: '14px', fontSize: '0.82rem', color: 'var(--color-blood-red)', fontWeight: 700 }}>
+
+              <div style={{ marginTop: '14px', fontSize: '0.84rem', color: melonAcento, fontWeight: 800, letterSpacing: '0.02em' }}>
                 ⚡ 1 donación = hasta 3 vidas salvadas
               </div>
             </div>
 
             {/* 2. Beneficios */}
             <div style={{
-              backgroundColor: 'var(--color-beige-light)',
+              backgroundColor: 'rgba(74, 6, 18, 0.65)',
               borderRadius: '20px',
               padding: '28px 24px',
-              border: '1px solid var(--color-border)',
+              border: '1.5px solid rgba(255, 226, 209, 0.22)',
+              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.35)',
               display: 'flex',
-              flexDirection: 'column'
+              flexDirection: 'column',
+              backdropFilter: 'blur(8px)'
             }}>
               <div style={{
                 width: '56px',
                 height: '56px',
                 borderRadius: '14px',
-                backgroundColor: 'rgba(92, 10, 26, 0.12)',
-                color: 'var(--color-wine-red)',
+                backgroundColor: 'rgba(255, 226, 209, 0.15)',
+                color: melonClaro,
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                marginBottom: '16px'
+                marginBottom: '16px',
+                border: '1px solid rgba(255, 226, 209, 0.3)'
               }}>
                 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
                 </svg>
               </div>
-              <h4 style={{ fontSize: '1.25rem', color: 'var(--color-wine-red)', marginBottom: '8px' }}>
+
+              <h4 style={{ fontSize: '1.3rem', color: melonClaro, fontWeight: 800, marginBottom: '8px' }}>
                 Beneficios para el donante
               </h4>
-              <p style={{ fontSize: '0.92rem', color: 'var(--color-text)', lineHeight: 1.55, flexGrow: 1 }}>
+
+              <p style={{ fontSize: '0.94rem', color: melonSuave, lineHeight: 1.6, flexGrow: 1 }}>
                 Texto breve sobre los beneficios para el donante: estimula la regeneración de nuevas células, equilibra los niveles de hierro y recibes un chequeo preventivo gratuito.
               </p>
-              <div style={{ marginTop: '14px', fontSize: '0.82rem', color: 'var(--color-wine-red)', fontWeight: 700 }}>
+
+              <div style={{ marginTop: '14px', fontSize: '0.84rem', color: melonAcento, fontWeight: 800, letterSpacing: '0.02em' }}>
                 🩺 Salud cardiovascular y celular
               </div>
             </div>
 
             {/* 3. Solidaridad */}
             <div style={{
-              backgroundColor: 'var(--color-beige-light)',
+              backgroundColor: 'rgba(74, 6, 18, 0.65)',
               borderRadius: '20px',
               padding: '28px 24px',
-              border: '1px solid var(--color-border)',
+              border: '1.5px solid rgba(255, 226, 209, 0.22)',
+              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.35)',
               display: 'flex',
-              flexDirection: 'column'
+              flexDirection: 'column',
+              backdropFilter: 'blur(8px)'
             }}>
               <div style={{
                 width: '56px',
                 height: '56px',
                 borderRadius: '14px',
-                backgroundColor: 'rgba(193, 39, 45, 0.12)',
-                color: 'var(--color-blood-red)',
+                backgroundColor: 'rgba(255, 226, 209, 0.15)',
+                color: melonClaro,
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                marginBottom: '16px'
+                marginBottom: '16px',
+                border: '1px solid rgba(255, 226, 209, 0.3)'
               }}>
                 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                   <circle cx="12" cy="12" r="10"/>
@@ -301,13 +352,16 @@ export default function ProblematicAndImportance({ onOpenDonorModal }) {
                   <line x1="15" y1="9" x2="15.01" y2="9"/>
                 </svg>
               </div>
-              <h4 style={{ fontSize: '1.25rem', color: 'var(--color-wine-red)', marginBottom: '8px' }}>
+
+              <h4 style={{ fontSize: '1.3rem', color: melonClaro, fontWeight: 800, marginBottom: '8px' }}>
                 Solidaridad comunitaria
               </h4>
-              <p style={{ fontSize: '0.92rem', color: 'var(--color-text)', lineHeight: 1.55, flexGrow: 1 }}>
+
+              <p style={{ fontSize: '0.94rem', color: melonSuave, lineHeight: 1.6, flexGrow: 1 }}>
                 Texto breve sobre el impacto en la comunidad: fortalece la red asistencial en la Amazonía, donde no podemos recibir suministros terrestres de otras regiones.
               </p>
-              <div style={{ marginTop: '14px', fontSize: '0.82rem', color: 'var(--color-blood-red)', fontWeight: 700 }}>
+
+              <div style={{ marginTop: '14px', fontSize: '0.84rem', color: melonAcento, fontWeight: 800, letterSpacing: '0.02em' }}>
                 🤝 Unión que sostiene a Iquitos
               </div>
             </div>
@@ -318,16 +372,17 @@ export default function ProblematicAndImportance({ onOpenDonorModal }) {
               PARTE 3: LA CIENCIA DEL FRACCIONAMIENTO (450 ML = 3 VIDAS)
              ========================================================================= */}
           <div style={{
-            backgroundColor: 'var(--color-beige)',
-            borderRadius: '20px',
+            backgroundColor: 'rgba(40, 2, 7, 0.7)',
+            borderRadius: '24px',
             padding: '32px 28px',
-            border: '1px solid var(--color-border)'
+            border: '1.5px solid rgba(255, 226, 209, 0.2)'
           }}>
             <div style={{ textAlign: 'center', marginBottom: '26px' }}>
-              <span style={{ fontSize: '0.84rem', fontWeight: 800, color: 'var(--color-wine-red)', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
+              <span style={{ fontSize: '0.86rem', fontWeight: 800, color: melonAcento, textTransform: 'uppercase', letterSpacing: '0.06em' }}>
                 ¿Qué contiene la sangre y cómo se fraccionan los 450 ml?
               </span>
-              <h4 style={{ fontSize: '1.5rem', color: 'var(--color-wine-red)', marginTop: '4px' }}>
+
+              <h4 style={{ fontSize: '1.55rem', color: melonClaro, marginTop: '6px', fontWeight: 800 }}>
                 Una sola donación, tres terapias biológicas distintas
               </h4>
             </div>
@@ -341,38 +396,43 @@ export default function ProblematicAndImportance({ onOpenDonorModal }) {
                 <div 
                   key={idx}
                   style={{
-                    backgroundColor: 'var(--color-white)',
+                    backgroundColor: 'rgba(65, 5, 15, 0.75)',
                     borderRadius: '16px',
                     padding: '20px',
-                    border: '1px solid var(--color-border)',
-                    boxShadow: 'var(--shadow-sm)'
+                    border: '1px solid rgba(255, 226, 209, 0.18)',
+                    boxShadow: '0 4px 14px rgba(0, 0, 0, 0.3)',
+                    color: melonClaro
                   }}
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px' }}>
                     <span style={{
-                      fontSize: '0.75rem',
-                      fontWeight: 700,
-                      color: 'var(--color-blood-red)',
-                      backgroundColor: 'rgba(193, 39, 45, 0.1)',
-                      padding: '2px 8px',
+                      fontSize: '0.76rem',
+                      fontWeight: 800,
+                      color: '#FFFFFF',
+                      backgroundColor: 'rgba(229, 37, 45, 0.65)',
+                      padding: '3px 8px',
                       borderRadius: '6px'
                     }}>
                       {comp.fraction}
                     </span>
                   </div>
-                  <h5 style={{ color: 'var(--color-wine-red)', fontSize: '1.05rem', marginBottom: '6px' }}>
+
+                  <h5 style={{ color: melonClaro, fontSize: '1.1rem', fontWeight: 800, marginBottom: '6px' }}>
                     {comp.name}
                   </h5>
-                  <p style={{ fontSize: '0.84rem', color: 'var(--color-text)', lineHeight: 1.45, marginBottom: '10px' }}>
+
+                  <p style={{ fontSize: '0.86rem', color: melonSuave, lineHeight: 1.5, marginBottom: '10px' }}>
                     {comp.role}
                   </p>
+
                   <div style={{
                     fontSize: '0.78rem',
-                    backgroundColor: 'var(--color-beige-light)',
+                    backgroundColor: 'rgba(0, 0, 0, 0.3)',
                     padding: '6px 10px',
                     borderRadius: '8px',
-                    color: 'var(--color-wine-red)',
-                    fontWeight: 600
+                    color: melonAcento,
+                    fontWeight: 700,
+                    border: '1px solid rgba(255, 226, 209, 0.15)'
                   }}>
                     🎯 {comp.target}
                   </div>
@@ -387,10 +447,10 @@ export default function ProblematicAndImportance({ onOpenDonorModal }) {
                 onClick={onOpenDonorModal}
                 className="btn-primary"
                 style={{
-                  padding: '14px 36px',
+                  padding: '15px 38px',
                   fontSize: '1.05rem',
                   borderRadius: '9999px',
-                  boxShadow: '0 8px 22px rgba(193, 39, 45, 0.35)'
+                  boxShadow: '0 8px 24px rgba(229, 37, 45, 0.5)'
                 }}
               >
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">

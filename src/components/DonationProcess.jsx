@@ -122,43 +122,118 @@ export default function DonationProcess() {
           </div>
         </div>
 
-        {/* Sección de Llamado a la Acción según Wireframe (Sección 7) */}
-        <div className="card-white" style={{
-          borderRadius: '28px',
-          padding: '54px 32px',
-          textAlign: 'center',
-          boxShadow: '0 20px 50px rgba(0, 0, 0, 0.5)'
+        {/* =========================================================================
+            SECCIÓN CTA: TU DONACIÓN PUEDE SALVAR VIDAS (FORMA Y FONDO DEL CORAZÓN)
+           ========================================================================= */}
+        <div style={{
+          display: 'flex',
+          justifyContent: 'center',
+          marginTop: '60px'
         }}>
-          <h2 style={{
-            fontSize: 'clamp(1.8rem, 4vw, 2.8rem)',
-            color: 'var(--color-wine-red)',
-            fontWeight: 900,
-            marginBottom: '18px',
-            textTransform: 'uppercase'
+          <div style={{
+            position: 'relative',
+            width: '100%',
+            maxWidth: '520px',
+            aspectRatio: '576 / 1024',
+            backgroundImage: "url('/corazon-aeloria.jpg')",
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            backgroundRepeat: 'no-repeat',
+            borderRadius: '32px',
+            overflow: 'hidden',
+            boxShadow: '0 24px 60px rgba(0, 0, 0, 0.65)',
+            border: '3px solid rgba(255, 255, 255, 0.7)',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+            padding: '38px 26px',
+            boxSizing: 'border-box'
           }}>
-            TU DONACIÓN PUEDE SALVAR VIDAS
-          </h2>
-          <p style={{
-            fontSize: '1.15rem',
-            color: '#333333',
-            maxWidth: '620px',
-            margin: '0 auto 32px auto',
-            lineHeight: 1.6
-          }}>
-            No dejes para mañana la vida que puedes salvar hoy en Iquitos. El procedimiento es rápido, seguro y atendido por profesionales.
-          </p>
-          <a 
-            href="#formulario" 
-            className="btn-primary" 
-            style={{ 
-              fontSize: '1.1rem',
-              padding: '16px 42px',
-              borderRadius: '9999px',
-              textDecoration: 'none'
-            }}
-          >
-            PARTICIPA AHORA
-          </a>
+            {/* Capa de iluminación y degradado artístico para resaltar el corazón al centro con texto legible */}
+            <div style={{
+              position: 'absolute',
+              inset: 0,
+              background: 'linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.35) 42%, rgba(255, 255, 255, 0.92) 85%, rgba(255, 255, 255, 0.98) 100%)',
+              backdropFilter: 'blur(1.5px)',
+              zIndex: 1
+            }} />
+
+            {/* Contenido Superior */}
+            <div style={{ position: 'relative', zIndex: 2, textAlign: 'center' }}>
+              <span style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '6px',
+                backgroundColor: 'rgba(193, 39, 45, 0.12)',
+                color: '#C1272D',
+                padding: '6px 16px',
+                borderRadius: '9999px',
+                fontSize: '0.84rem',
+                fontWeight: 800,
+                letterSpacing: '0.08em',
+                textTransform: 'uppercase',
+                border: '1px solid rgba(193, 39, 45, 0.25)',
+                marginBottom: '14px'
+              }}>
+                ❤️ Latido de Vida • Aeloria
+              </span>
+
+              <h2 style={{
+                fontSize: 'clamp(1.7rem, 4vw, 2.3rem)',
+                color: '#111111',
+                fontWeight: 900,
+                lineHeight: 1.15,
+                textTransform: 'uppercase',
+                letterSpacing: '-0.02em',
+                textShadow: '0 2px 8px rgba(255, 255, 255, 0.9)'
+              }}>
+                TU DONACIÓN PUEDE SALVAR VIDAS
+              </h2>
+            </div>
+
+            {/* Espacio central transparente que deja lucir la pintura del corazón */}
+            <div style={{ flexGrow: 1, minHeight: '130px' }} />
+
+            {/* Contenido Inferior con fondo claro para lectura perfecta */}
+            <div style={{
+              position: 'relative',
+              zIndex: 2,
+              textAlign: 'center',
+              backgroundColor: 'rgba(255, 255, 255, 0.92)',
+              borderRadius: '22px',
+              padding: '24px 20px',
+              border: '1.5px solid rgba(255, 255, 255, 0.9)',
+              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.15)',
+              backdropFilter: 'blur(8px)'
+            }}>
+              <p style={{
+                fontSize: '1.02rem',
+                color: '#111111',
+                lineHeight: 1.6,
+                fontWeight: 600,
+                marginBottom: '20px'
+              }}>
+                No dejes para mañana la vida que puedes salvar hoy en Iquitos. El procedimiento es rápido, seguro y atendido por profesionales de la salud.
+              </p>
+
+              <a 
+                href="#formulario" 
+                className="btn-primary" 
+                style={{ 
+                  fontSize: '1.05rem',
+                  padding: '15px 36px',
+                  borderRadius: '9999px',
+                  textDecoration: 'none',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  boxShadow: '0 8px 24px rgba(193, 39, 45, 0.45)'
+                }}
+              >
+                <span>❤️</span> PARTICIPA AHORA
+              </a>
+            </div>
+          </div>
         </div>
 
       </div>

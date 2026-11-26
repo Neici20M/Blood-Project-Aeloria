@@ -2,7 +2,8 @@ import React, { useState } from 'react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import AboutUs from './components/AboutUs'
-import ProblematicAndImportance from './components/ProblematicAndImportance'
+import Problematic from './components/Problematic'
+import SolucionYSolidaridad from './components/SolucionYSolidaridad'
 import MotivationCards from './components/MotivationCards'
 import MythsVsFacts from './components/MythsVsFacts'
 import Requirements from './components/Requirements'
@@ -27,45 +28,48 @@ export default function App() {
 
   return (
     <div className="app-container" style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
-      {/* 1. Menú fijo arriba (sin el botón al lado ni sedes) */}
-      <Navbar onOpenDonorModal={handleOpenDonorModal} />
+      {/* 1. Menú fijo arriba con Buscador de 3 Puntos */}
+      <Navbar />
 
       <main style={{ flexGrow: 1 }}>
-        {/* 2. Hero: Blood project: Aeloria / DONAR SANGRE ES SALVAR VIDAS */}
-        <Hero onOpenDonorModal={handleOpenDonorModal} />
+        {/* 2. Hero principal: Blood project: Aeloria */}
+        <Hero />
 
-        {/* 3. Sobre nosotros (AELORIA) */}
+        {/* 3. Sobre nosotros (Equipo AELORIA) */}
         <AboutUs />
 
-        {/* 4 y 5. SECCIÓN UNIFICADA: La Problemática y la Importancia de Donar */}
-        <ProblematicAndImportance onOpenDonorModal={handleOpenDonorModal} />
+        {/* 4. SECCIÓN PROBLEMÁTICA: La sangre no se fabrica (9,600 - 10,000 unidades y epidemiología) */}
+        <Problematic />
+
+        {/* 5. SECCIÓN DEDICADA: SOLUCIÓN Y SOLIDARIDAD (La importancia de donar y fraccionamiento) */}
+        <SolucionYSolidaridad />
 
         {/* 6. Motivación para donar: 4 tarjetas animadas */}
         <MotivationCards />
 
-        {/* 7. Mitos y verdades interactivo */}
+        {/* 7. Mitos y verdades interactivo en 3D */}
         <MythsVsFacts />
 
-        {/* 8. Requisitos para donar (checklist interactivo del wireframe) */}
+        {/* 8. Requisitos para donar (checklist interactivo) */}
         <Requirements />
 
-        {/* 9. Proceso de donación en 4 pasos del wireframe */}
+        {/* 9. Proceso de donación en 4 pasos */}
         <DonationProcess />
 
-        {/* 10. Calculadora de vidas salvadas */}
+        {/* 10. Calculadora de vidas salvadas en tiempo real */}
         <LifeCalculator />
 
-        {/* 11. Sección que abre el globo emergente de registro */}
+        {/* 11. Sección final con el botón inferior de registro */}
         <DonorForm onOpenDonorModal={handleOpenDonorModal} />
 
         {/* 12. Frases motivadoras inspiracionales */}
         <QuotesBanner />
       </main>
 
-      {/* 13. Footer (Jayla Lozano y Neici Muñoz / Grupo AELORIA) */}
+      {/* 13. Footer */}
       <Footer />
 
-      {/* Botón flotante dinámico que sigue la secuencia exacta de scroll al subir y bajar */}
+      {/* Botón flotante dinámico que sigue la secuencia exacta de subir y bajar con el scroll */}
       <FloatingDonorButton onOpenDonorModal={handleOpenDonorModal} />
 
       {/* Globo Aparte / Ventana Emergente para el Registro de Donante */}

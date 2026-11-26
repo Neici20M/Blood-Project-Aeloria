@@ -5,96 +5,129 @@ export default function Problematic() {
   const [selectedDisease, setSelectedDisease] = useState(0)
 
   return (
-    <section id="problematica" className="section-beige">
+    <section id="problematica" style={{ paddingTop: '85px', paddingBottom: '90px' }}>
       <div className="container">
         
-        {/* Cabecera de sección */}
-        <div className="section-header">
-          <div className="section-badge">EVIDENCIA CIENTÍFICA</div>
+        {/* Cabecera de la sección */}
+        <div className="section-header" style={{ marginBottom: '46px' }}>
+          <div className="section-badge">CRISIS Y EVIDENCIA CIENTÍFICA</div>
           <h2 className="section-title">LA PROBLEMÁTICA: LA SANGRE NO SE FABRICA</h2>
           <p className="section-subtitle">
-            Datos reales sobre la escasez de unidades en el Perú y las enfermedades críticas donde cada gota es la diferencia entre la vida y la muerte.
+            En el Perú y especialmente en la región Loreto, la falta de donantes voluntarios fidelizados pone en riesgo diario la vida de cientos de personas.
           </p>
         </div>
 
-        {/* Tarjetas estadísticas de datos científicos */}
+        {/* =========================================================================
+            PARTE 1: TARJETAS DE ESTADÍSTICAS CIENTÍFICAS (FONDO BLANCO, LETRAS NEGRAS)
+           ========================================================================= */}
         <div style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
-          gap: '24px',
-          marginBottom: '56px'
+          gap: '22px',
+          marginBottom: '48px'
         }}>
           {SCIENTIFIC_STATS.map((stat, idx) => (
             <div 
               key={idx} 
               className="card-white" 
               style={{
+                backgroundColor: '#FFFFFF',
+                borderRadius: '20px',
                 textAlign: 'center',
                 padding: '28px 20px',
-                borderTop: `4px solid ${idx % 2 === 0 ? 'var(--color-blood-red)' : 'var(--color-wine-red)'}`
+                borderTop: `4px solid ${idx % 2 === 0 ? '#C1272D' : '#5C0A1A'}`,
+                border: '1.5px solid rgba(0, 0, 0, 0.08)',
+                boxShadow: '0 10px 26px rgba(0, 0, 0, 0.25)',
+                display: 'flex',
+                flexDirection: 'column',
+                justifyContent: 'space-between'
               }}
             >
-              <div style={{
-                fontSize: '2.5rem',
-                fontWeight: 900,
-                color: idx % 2 === 0 ? 'var(--color-blood-red)' : 'var(--color-wine-red)',
-                fontFamily: 'var(--font-display)',
-                marginBottom: '8px'
-              }}>
-                {stat.value}
+              <div>
+                <div style={{
+                  fontSize: '2.4rem',
+                  fontWeight: 900,
+                  color: idx % 2 === 0 ? '#C1272D' : '#5C0A1A',
+                  fontFamily: 'var(--font-display)',
+                  marginBottom: '8px',
+                  letterSpacing: '-0.02em'
+                }}>
+                  {stat.value}
+                </div>
+
+                <div style={{
+                  fontSize: '1.08rem',
+                  fontWeight: 800,
+                  color: '#111111',
+                  marginBottom: '10px'
+                }}>
+                  {stat.label}
+                </div>
+
+                <p style={{
+                  fontSize: '0.94rem',
+                  color: '#222222',
+                  lineHeight: 1.6
+                }}>
+                  {stat.description}
+                </p>
               </div>
-              <h4 style={{
-                fontSize: '1.05rem',
-                color: 'var(--color-black)',
-                fontWeight: 700,
-                marginBottom: '8px'
+
+              <div style={{
+                marginTop: '16px',
+                fontSize: '0.8rem',
+                color: '#555555',
+                borderTop: '1px solid #EEEEEE',
+                paddingTop: '10px',
+                fontWeight: 600
               }}>
-                {stat.label}
-              </h4>
-              <p style={{
-                fontSize: '0.88rem',
-                color: 'var(--color-text-muted)',
-                lineHeight: 1.5
-              }}>
-                {stat.description}
-              </p>
+                🏥 Requerimiento asistencial en Loreto
+              </div>
             </div>
           ))}
         </div>
 
-        {/* Sección interactiva: Enfermedades que requieren donación */}
+        {/* =========================================================================
+            PARTE 2: ENFERMEDADES FRECUENTES EN LORETO (FONDO BLANCO, LETRAS NEGRAS)
+           ========================================================================= */}
         <div style={{
-          backgroundColor: 'var(--color-white)',
-          borderRadius: '24px',
-          padding: '36px',
-          boxShadow: 'var(--shadow-card)',
-          border: '1px solid var(--color-border)'
+          backgroundColor: '#FFFFFF',
+          borderRadius: '26px',
+          padding: '38px 30px',
+          boxShadow: '0 16px 40px rgba(0, 0, 0, 0.35)',
+          border: '2px solid rgba(193, 39, 45, 0.2)'
         }}>
-          <div style={{ marginBottom: '28px', textAlign: 'center' }}>
+          <div style={{ textAlign: 'center', marginBottom: '28px' }}>
             <span style={{
-              color: 'var(--color-blood-red)',
-              fontWeight: 700,
               fontSize: '0.86rem',
+              fontWeight: 800,
+              color: '#C1272D',
               textTransform: 'uppercase',
-              letterSpacing: '0.08em'
+              letterSpacing: '0.06em',
+              display: 'inline-block',
+              backgroundColor: 'rgba(193, 39, 45, 0.08)',
+              padding: '4px 14px',
+              borderRadius: '9999px',
+              marginBottom: '10px'
             }}>
-              Impacto Clínico en Hospitales
+              Epidemiología Amazónica
             </span>
-            <h3 style={{ fontSize: '1.8rem', color: 'var(--color-wine-red)', marginTop: '6px' }}>
+
+            <h3 style={{ fontSize: '1.85rem', color: '#111111', fontWeight: 900 }}>
               ¿En qué enfermedades y emergencias se necesita tu sangre?
             </h3>
-            <p style={{ color: 'var(--color-text-muted)', fontSize: '0.98rem' }}>
-              Selecciona una condición clínica para ver la necesidad médica directa:
+            <p style={{ fontSize: '1.02rem', color: '#333333', maxWidth: '700px', margin: '8px auto 0 auto' }}>
+              Selecciona una patología para conocer su gravedad clínica y por qué la disponibilidad inmediata de hemocomponentes define la supervivencia:
             </p>
           </div>
 
-          {/* Selector de enfermedades (Tabs interactivas) */}
+          {/* Botones de selección de enfermedad */}
           <div style={{
             display: 'flex',
             flexWrap: 'wrap',
             gap: '10px',
             justifyContent: 'center',
-            marginBottom: '32px'
+            marginBottom: '28px'
           }}>
             {DISEASES_DATA.map((disease, idx) => (
               <button
@@ -102,27 +135,29 @@ export default function Problematic() {
                 type="button"
                 onClick={() => setSelectedDisease(idx)}
                 style={{
-                  padding: '10px 20px',
+                  padding: '10px 18px',
                   borderRadius: '9999px',
-                  fontSize: '0.9rem',
-                  fontWeight: 600,
-                  border: selectedDisease === idx ? '2px solid var(--color-blood-red)' : '1px solid var(--color-border)',
-                  backgroundColor: selectedDisease === idx ? 'var(--color-blood-red)' : 'var(--color-beige-light)',
-                  color: selectedDisease === idx ? 'var(--color-white)' : 'var(--color-black)',
-                  boxShadow: selectedDisease === idx ? '0 4px 12px rgba(193, 39, 45, 0.25)' : 'none'
+                  fontSize: '0.92rem',
+                  fontWeight: 700,
+                  cursor: 'pointer',
+                  transition: 'all 0.25s ease',
+                  border: selectedDisease === idx ? '2px solid #C1272D' : '1px solid #D1D5DB',
+                  backgroundColor: selectedDisease === idx ? '#C1272D' : '#F9FAFB',
+                  color: selectedDisease === idx ? '#FFFFFF' : '#111111',
+                  boxShadow: selectedDisease === idx ? '0 4px 12px rgba(193, 39, 45, 0.3)' : 'none'
                 }}
               >
-                {disease.title.split(' ')[0]} {disease.title.split(' ')[1] || ''}
+                {disease.title}
               </button>
             ))}
           </div>
 
-          {/* Detalle de la enfermedad seleccionada */}
+          {/* Tarjeta de detalle de la enfermedad seleccionada con texto negro super legible */}
           <div style={{
-            backgroundColor: 'var(--color-beige-light)',
-            borderRadius: '18px',
-            padding: '28px',
-            border: '1px solid var(--color-border)',
+            backgroundColor: '#FDFBF7',
+            borderRadius: '20px',
+            padding: '30px',
+            border: '1.5px solid rgba(0, 0, 0, 0.08)',
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
             gap: '24px',
@@ -131,43 +166,44 @@ export default function Problematic() {
             <div>
               <div style={{
                 display: 'inline-block',
-                backgroundColor: 'rgba(92, 10, 26, 0.1)',
-                color: 'var(--color-wine-red)',
                 fontSize: '0.8rem',
-                fontWeight: 700,
+                fontWeight: 800,
+                color: '#C1272D',
+                backgroundColor: 'rgba(193, 39, 45, 0.1)',
                 padding: '4px 12px',
-                borderRadius: '8px',
+                borderRadius: '6px',
                 marginBottom: '10px'
               }}>
                 {DISEASES_DATA[selectedDisease].tag}
               </div>
-              <h4 style={{ fontSize: '1.4rem', color: 'var(--color-wine-red)', marginBottom: '12px' }}>
+
+              <h4 style={{ fontSize: '1.65rem', color: '#111111', fontWeight: 800, marginBottom: '12px' }}>
                 {DISEASES_DATA[selectedDisease].title}
               </h4>
-              <p style={{ fontSize: '1.02rem', color: 'var(--color-text)', lineHeight: 1.6 }}>
+
+              <p style={{ fontSize: '1.02rem', color: '#222222', lineHeight: 1.65, marginBottom: '14px' }}>
                 {DISEASES_DATA[selectedDisease].description}
               </p>
             </div>
 
             <div style={{
-              backgroundColor: 'var(--color-white)',
-              padding: '20px 24px',
-              borderRadius: '14px',
-              borderLeft: '4px solid var(--color-blood-red)',
-              boxShadow: 'var(--shadow-sm)'
+              backgroundColor: '#FFFFFF',
+              borderRadius: '16px',
+              padding: '24px',
+              border: '2px solid rgba(193, 39, 45, 0.18)',
+              boxShadow: '0 4px 16px rgba(0, 0, 0, 0.06)'
             }}>
-              <span style={{ display: 'block', fontSize: '0.82rem', fontWeight: 700, color: 'var(--color-blood-red)', textTransform: 'uppercase' }}>
-                Requerimiento Transfusional
+              <span style={{ fontSize: '0.82rem', fontWeight: 800, color: '#5C0A1A', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+                Requerimiento transfusional indispensable
               </span>
-              <p style={{ fontSize: '1.1rem', fontWeight: 700, color: 'var(--color-wine-red)', marginTop: '6px' }}>
+              <p style={{ fontSize: '1.18rem', fontWeight: 800, color: '#C1272D', marginTop: '6px' }}>
                 {DISEASES_DATA[selectedDisease].need}
               </p>
-              <div style={{ marginTop: '14px', fontSize: '0.85rem', color: 'var(--color-text-muted)' }}>
-                🏥 Casos atendidos a diario en el Hospital Regional de Loreto y Hospital Apoyo Iquitos.
+              <div style={{ marginTop: '14px', fontSize: '0.88rem', color: '#333333' }}>
+                🏥 Respaldo continuo en el <strong>Hospital Regional de Loreto "Felipe Arriola Iglesias"</strong> y el <strong>Hospital Apoyo Iquitos "César Garayar García"</strong>.
               </div>
             </div>
           </div>
-
         </div>
 
       </div>

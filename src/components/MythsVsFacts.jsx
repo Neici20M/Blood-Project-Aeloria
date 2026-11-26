@@ -262,7 +262,7 @@ export default function MythsVsFacts() {
                   </div>
 
                   {/* ========================================================
-                      CARA TRASERA: LA REALIDAD (Fondo Rojo Oscuro Elegante)
+                      CARA TRASERA: LA REALIDAD (FONDO CLARO, LETRAS NEGRAS)
                      ======================================================== */}
                   <div style={{
                     position: 'absolute',
@@ -273,11 +273,11 @@ export default function MythsVsFacts() {
                     backfaceVisibility: 'hidden',
                     WebkitBackfaceVisibility: 'hidden',
                     transform: 'rotateY(180deg)',
-                    background: 'linear-gradient(145deg, #420612 0%, #200207 100%)',
+                    backgroundColor: '#FFFFFF',
                     borderRadius: '24px',
                     padding: '30px 26px',
-                    border: '2px solid rgba(245, 238, 221, 0.4)',
-                    boxShadow: '0 16px 36px rgba(0, 0, 0, 0.4)',
+                    border: '2px solid rgba(46, 125, 50, 0.4)',
+                    boxShadow: '0 16px 36px rgba(0, 0, 0, 0.35)',
                     display: 'flex',
                     flexDirection: 'column',
                     justifyContent: 'space-between',
@@ -292,8 +292,8 @@ export default function MythsVsFacts() {
                         marginBottom: '14px'
                       }}>
                         <span style={{
-                          backgroundColor: '#2E7D32',
-                          color: '#FFFFFF',
+                          backgroundColor: 'rgba(46, 125, 50, 0.12)',
+                          color: '#1B5E20',
                           fontSize: '0.8rem',
                           fontWeight: 800,
                           padding: '4px 12px',
@@ -308,38 +308,40 @@ export default function MythsVsFacts() {
 
                         <span style={{
                           fontSize: '0.78rem',
-                          color: 'var(--color-beige)',
+                          color: '#1B5E20',
                           fontWeight: 700,
-                          backgroundColor: 'rgba(255, 255, 255, 0.12)',
+                          backgroundColor: '#F0FDF4',
                           padding: '3px 8px',
-                          borderRadius: '8px'
+                          borderRadius: '8px',
+                          border: '1px solid rgba(46, 125, 50, 0.2)'
                         }}>
                           Volver ↺
                         </span>
                       </div>
 
-                      {/* Explicación de la Realidad en blanco */}
+                      {/* Explicación de la Realidad en letras negras de alta legibilidad */}
                       <p style={{
-                        fontSize: '1rem',
-                        color: '#FFFFFF',
-                        lineHeight: 1.55,
-                        fontWeight: 600,
+                        fontSize: '1.02rem',
+                        color: '#111111',
+                        lineHeight: 1.6,
+                        fontWeight: 700,
                         marginBottom: '12px'
                       }}>
                         {item.fact}
                       </p>
 
-                      {/* Evidencia médica */}
+                      {/* Evidencia médica con fondo claro y texto oscuro */}
                       <div style={{
-                        backgroundColor: 'rgba(255, 255, 255, 0.1)',
-                        padding: '8px 12px',
-                        borderRadius: '10px',
-                        fontSize: '0.82rem',
-                        color: 'var(--color-beige)',
-                        fontWeight: 600,
-                        border: '1px solid rgba(255, 255, 255, 0.15)'
+                        backgroundColor: '#F8FAFC',
+                        padding: '10px 14px',
+                        borderRadius: '12px',
+                        fontSize: '0.86rem',
+                        color: '#222222',
+                        lineHeight: 1.5,
+                        fontWeight: 500,
+                        border: '1px solid #E2E8F0'
                       }}>
-                        🔬 <strong>Evidencia:</strong> {item.scientificReason}
+                        🔬 <strong style={{ color: '#0F172A' }}>Evidencia médica:</strong> {item.scientificReason}
                       </div>
                     </div>
 
@@ -349,10 +351,10 @@ export default function MythsVsFacts() {
                       alignItems: 'center',
                       justifyContent: 'center',
                       paddingTop: '12px',
-                      borderTop: '1px solid rgba(255, 255, 255, 0.2)',
+                      borderTop: '1px solid #EEEEEE',
                       marginTop: '12px'
                     }}>
-                      <span style={{ fontSize: '0.82rem', color: 'var(--color-beige)', fontWeight: 700 }}>
+                      <span style={{ fontSize: '0.82rem', color: '#1B5E20', fontWeight: 800 }}>
                         ↺ Toca para girar al mito
                       </span>
                     </div>

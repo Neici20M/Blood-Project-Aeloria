@@ -94,46 +94,54 @@ export default function Hero({ onOpenDonorModal }) {
             Una frase motivadora breve: <strong style={{ color: '#FFFFFF' }}>tu gesto solidario</strong> le da una nueva oportunidad a quien más lo necesita en los hospitales de nuestra región.
           </p>
 
-          {/* BOTONES PRINCIPALES: "Quiero ser donante" y "Desmentir mitos" */}
+          {/* BOTONES PRINCIPALES DE EXPLORACIÓN DE INFORMACIÓN */}
           <div style={{
             display: 'flex',
             flexWrap: 'wrap',
             gap: '16px',
             alignItems: 'center'
           }}>
-            <button 
-              type="button"
-              onClick={onOpenDonorModal}
+            <a 
+              href="#problematica"
               className="btn-primary" 
               style={{
                 fontSize: '1.05rem',
                 padding: '16px 36px',
                 borderRadius: '9999px',
-                border: 'none',
-                cursor: 'pointer'
+                textDecoration: 'none',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px'
               }}
             >
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
-              </svg>
-              Quiero ser donante
-            </button>
-
-            <a 
-              href="#mitos" 
-              className="btn-secondary"
-              style={{
-                fontSize: '1.05rem',
-                padding: '15px 32px',
-                borderRadius: '9999px'
-              }}
-            >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                 <circle cx="12" cy="12" r="10"/>
                 <line x1="12" y1="16" x2="12" y2="12"/>
                 <line x1="12" y1="8" x2="12.01" y2="8"/>
               </svg>
-              Desmentir mitos
+              Conocer problemática
+            </a>
+
+            <a 
+              href="#solucion-y-solidaridad" 
+              className="btn-secondary"
+              style={{
+                fontSize: '1.05rem',
+                padding: '15px 32px',
+                borderRadius: '9999px',
+                textDecoration: 'none',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px'
+              }}
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+              Solución y Solidaridad
             </a>
           </div>
 
@@ -233,20 +241,23 @@ export default function Hero({ onOpenDonorModal }) {
                 Un recurso biológico irremplazable. Tu donación voluntaria es el latido de esperanza que salva vidas.
               </p>
 
-              {/* Botón rápido en la tarjeta */}
-              <button
-                type="button"
-                onClick={onOpenDonorModal}
+              {/* Enlace de exploración en la tarjeta */}
+              <a
+                href="#solucion-y-solidaridad"
                 className="btn-primary"
                 style={{
+                  display: 'block',
+                  textAlign: 'center',
+                  textDecoration: 'none',
                   width: '100%',
                   padding: '12px 24px',
                   fontSize: '0.96rem',
-                  borderRadius: '9999px'
+                  borderRadius: '9999px',
+                  boxSizing: 'border-box'
                 }}
               >
-                Ser Donante Voluntario
-              </button>
+                Conocer la solución ➔
+              </a>
             </div>
           </div>
         </div>

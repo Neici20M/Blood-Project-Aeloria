@@ -109,14 +109,23 @@ export default function AboutUs() {
               </p>
             </div>
 
-            <p style={{
-              fontSize: '1.05rem',
-              color: 'var(--color-beige)',
-              lineHeight: 1.7,
+            <div style={{
+              backgroundColor: '#FFFFFF',
+              borderRadius: '20px',
+              padding: '24px 28px',
+              border: '1.5px solid rgba(0, 0, 0, 0.08)',
+              boxShadow: '0 8px 24px rgba(0, 0, 0, 0.25)',
               marginBottom: '28px'
             }}>
-              Nacemos con el objetivo de derribar las barreras de desinformación, miedos infundados y la falta de donantes altruistas. A través de tecnología amigable y educación científica rigurosa, construimos un puente entre quienes desean ayudar y los pacientes que libran una batalla decisiva cada día en la Amazonía peruana.
-            </p>
+              <p style={{
+                fontSize: '1.05rem',
+                color: '#111111',
+                lineHeight: 1.7,
+                margin: 0
+              }}>
+                Nacemos con el objetivo de derribar las barreras de desinformación, miedos infundados y la falta de donantes altruistas. A través de tecnología amigable y educación científica rigurosa, construimos un puente entre quienes desean ayudar y los pacientes que libran una batalla decisiva cada día en la Amazonía peruana.
+              </p>
+            </div>
 
             {/* BOTÓN CONOCER MÁS DEL WIREFRAME */}
             <button 

@@ -3,7 +3,7 @@ import { MOTIVATION_CARDS } from '../data/bloodData'
 
 export default function MotivationCards() {
   return (
-    <section className="section-beige" style={{ position: 'relative' }}>
+    <section id="motivacion" className="section-beige" style={{ position: 'relative' }}>
       <div className="container">
         
         {/* Cabecera de sección: 4 tarjetas animadas para motivar a donar */}

@@ -44,20 +44,20 @@ export default function App() {
         {/* 5. SECCIÓN DEDICADA: SOLUCIÓN Y SOLIDARIDAD (La importancia de donar y fraccionamiento) */}
         <SolucionYSolidaridad />
 
-        {/* 6. Motivación para donar: 4 tarjetas animadas */}
+        {/* 6. CALCULADORA DE VIDAS SALVADAS (Ubicada inmediatamente debajo de Solución y Solidaridad) */}
+        <LifeCalculator />
+
+        {/* 7. Motivación para donar: 4 tarjetas animadas */}
         <MotivationCards />
 
-        {/* 7. Mitos y verdades interactivo en 3D */}
+        {/* 8. Mitos y verdades interactivo en 3D */}
         <MythsVsFacts />
 
-        {/* 8. Requisitos para donar (checklist interactivo) */}
+        {/* 9. Requisitos para donar (checklist interactivo) */}
         <Requirements />
 
-        {/* 9. Proceso de donación en 4 pasos */}
+        {/* 10. Proceso de donación en 4 pasos */}
         <DonationProcess />
-
-        {/* 10. Calculadora de vidas salvadas en tiempo real */}
-        <LifeCalculator />
 
         {/* 11. Sección final con el botón inferior de registro */}
         <DonorForm onOpenDonorModal={handleOpenDonorModal} />

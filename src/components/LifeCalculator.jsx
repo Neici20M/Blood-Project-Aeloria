@@ -92,100 +92,104 @@ export default function LifeCalculator() {
           }}>
             {/* Vidas salvadas */}
             <div style={{
-              backgroundColor: 'var(--color-beige-light)',
+              backgroundColor: '#FFF5F5',
               borderRadius: '20px',
               padding: '24px 18px',
               textAlign: 'center',
-              border: '2px solid rgba(193, 39, 45, 0.2)'
+              border: '2px solid rgba(193, 39, 45, 0.25)',
+              boxShadow: '0 4px 12px rgba(0, 0, 0, 0.04)'
             }}>
               <div style={{
                 fontSize: '2.8rem',
                 fontWeight: 900,
-                color: 'var(--color-blood-red)',
+                color: '#C1272D',
                 lineHeight: 1,
                 marginBottom: '8px'
               }}>
                 {livesSaved}
               </div>
-              <div style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--color-wine-red)' }}>
+              <div style={{ fontSize: '1.05rem', fontWeight: 800, color: '#111111' }}>
                 Vidas Salvadas
               </div>
-              <div style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)', marginTop: '4px' }}>
+              <div style={{ fontSize: '0.84rem', color: '#444444', marginTop: '4px', fontWeight: 600 }}>
                 Receptores directos
               </div>
             </div>
 
             {/* Mililitros de vida */}
             <div style={{
-              backgroundColor: 'var(--color-beige-light)',
+              backgroundColor: '#F8FAFC',
               borderRadius: '20px',
               padding: '24px 18px',
               textAlign: 'center',
-              border: '1px solid var(--color-border)'
+              border: '1.5px solid rgba(0, 0, 0, 0.08)',
+              boxShadow: '0 4px 12px rgba(0, 0, 0, 0.04)'
             }}>
               <div style={{
                 fontSize: '2.5rem',
                 fontWeight: 900,
-                color: 'var(--color-wine-red)',
+                color: '#5C0A1A',
                 lineHeight: 1,
                 marginBottom: '8px'
               }}>
                 {mlDonated} <span style={{ fontSize: '1.2rem' }}>ml</span>
               </div>
-              <div style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--color-wine-red)' }}>
+              <div style={{ fontSize: '1.05rem', fontWeight: 800, color: '#111111' }}>
                 Sangre Donada
               </div>
-              <div style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)', marginTop: '4px' }}>
-                Regenerada por tu cuerpo
+              <div style={{ fontSize: '0.84rem', color: '#444444', marginTop: '4px', fontWeight: 600 }}>
+                Regenerada naturalmente
               </div>
             </div>
 
             {/* Plaquetas */}
             <div style={{
-              backgroundColor: 'var(--color-beige-light)',
+              backgroundColor: '#F0FDF4',
               borderRadius: '20px',
               padding: '24px 18px',
               textAlign: 'center',
-              border: '1px solid var(--color-border)'
+              border: '1.5px solid rgba(34, 197, 94, 0.25)',
+              boxShadow: '0 4px 12px rgba(0, 0, 0, 0.04)'
             }}>
               <div style={{
                 fontSize: '2.5rem',
                 fontWeight: 900,
-                color: 'var(--color-blood-red)',
+                color: '#15803D',
                 lineHeight: 1,
                 marginBottom: '8px'
               }}>
                 {plateletsUnits}
               </div>
-              <div style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--color-wine-red)' }}>
+              <div style={{ fontSize: '1.05rem', fontWeight: 800, color: '#111111' }}>
                 Pool de Plaquetas
               </div>
-              <div style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)', marginTop: '4px' }}>
+              <div style={{ fontSize: '0.84rem', color: '#444444', marginTop: '4px', fontWeight: 600 }}>
                 Para dengue o leucemia
               </div>
             </div>
 
             {/* Glóbulos rojos */}
             <div style={{
-              backgroundColor: 'var(--color-beige-light)',
+              backgroundColor: '#FDFBF7',
               borderRadius: '20px',
               padding: '24px 18px',
               textAlign: 'center',
-              border: '1px solid var(--color-border)'
+              border: '1.5px solid rgba(0, 0, 0, 0.08)',
+              boxShadow: '0 4px 12px rgba(0, 0, 0, 0.04)'
             }}>
               <div style={{
                 fontSize: '2.5rem',
                 fontWeight: 900,
-                color: 'var(--color-wine-red)',
+                color: '#C1272D',
                 lineHeight: 1,
                 marginBottom: '8px'
               }}>
                 ~{redBloodCellsGrams} <span style={{ fontSize: '1.2rem' }}>ml</span>
               </div>
-              <div style={{ fontSize: '1rem', fontWeight: 800, color: 'var(--color-wine-red)' }}>
+              <div style={{ fontSize: '1.05rem', fontWeight: 800, color: '#111111' }}>
                 Hematíes Puros
               </div>
-              <div style={{ fontSize: '0.82rem', color: 'var(--color-text-muted)', marginTop: '4px' }}>
+              <div style={{ fontSize: '0.84rem', color: '#444444', marginTop: '4px', fontWeight: 600 }}>
                 Oxígeno para cirugías
               </div>
             </div>
@@ -193,14 +197,15 @@ export default function LifeCalculator() {
 
           {/* Mensaje motivador según la cantidad */}
           <div style={{
-            backgroundColor: 'var(--color-beige)',
+            backgroundColor: '#F8FAFC',
             borderRadius: '16px',
             padding: '18px 24px',
             textAlign: 'center',
-            fontSize: '1rem',
-            color: 'var(--color-wine-red)',
-            fontWeight: 600,
-            borderLeft: '4px solid var(--color-blood-red)'
+            fontSize: '1.02rem',
+            color: '#111111',
+            fontWeight: 700,
+            borderLeft: '5px solid #C1272D',
+            border: '1px solid rgba(0, 0, 0, 0.06)'
           }}>
             🌟 {donationsCount >= 4 
               ? '¡Eres un donante recurrente ejemplar! Tu compromiso mantiene vivo el banco de sangre de Iquitos.' 

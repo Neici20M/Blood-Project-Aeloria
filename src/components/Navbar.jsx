@@ -28,17 +28,17 @@ export default function Navbar() {
     return () => document.removeEventListener('mousedown', handleClickOutside)
   }, [isSectionsOpen])
 
-  // Lista completa de secciones para el buscador de 3 puntos
+  // Lista completa de secciones para el buscador de 3 puntos (con Calculadora debajo de Solución y Solidaridad)
   const SECTIONS = [
     { id: 'inicio', title: 'Inicio', icon: '🏠', desc: 'Portada principal y logotipo oficial' },
     { id: 'sobre-nosotros', title: 'Sobre nosotros', icon: '👥', desc: 'Equipo AELORIA (Jayla Lozano y Neici Muñoz)' },
     { id: 'problematica', title: 'Problemática', icon: '📊', desc: '9,600 - 10,000 unidades al año en Iquitos y epidemiología' },
     { id: 'solucion-y-solidaridad', title: 'Solución y Solidaridad', icon: '🤝', desc: 'Importancia de donar, vidas salvadas y fraccionamiento' },
+    { id: 'calculadora', title: 'Calculadora de vidas', icon: '🧮', desc: 'Calcula en tiempo real el impacto de tus donaciones' },
     { id: 'motivacion', title: 'Motivación para donar', icon: '💡', desc: '4 razones biológicas y humanas para donar hoy' },
     { id: 'mitos', title: 'Mitos vs Realidad', icon: '⚖️', desc: 'Tarjetas 3D interactivas con evidencia médica' },
     { id: 'requisitos', title: 'Requisitos para donar', icon: '📋', desc: 'Autotest y checklist de aptitud física' },
     { id: 'proceso', title: 'Proceso de donación', icon: '🔄', desc: 'Los 4 pasos clínicos seguros y sin dolor' },
-    { id: 'calculadora', title: 'Calculadora de vidas', icon: '🧮', desc: 'Calcula en tiempo real el impacto de tus donaciones' },
     { id: 'formulario', title: 'Registro de Donante', icon: '✍️', desc: 'Globo de registro voluntario y carnet digital' },
   ]
 
@@ -116,7 +116,8 @@ export default function Navbar() {
               <li><a href="#inicio" className="nav-link">Inicio</a></li>
               <li><a href="#sobre-nosotros" className="nav-link">Nosotros</a></li>
               <li><a href="#problematica" className="nav-link">Problemática</a></li>
-              <li><a href="#solucion-y-solidaridad" className="nav-link">Solución y Solidaridad</a></li>
+              <li><a href="#solucion-y-solidaridad" className="nav-link">Solución</a></li>
+              <li><a href="#calculadora" className="nav-link">Calculadora</a></li>
               <li><a href="#mitos" className="nav-link">Mitos</a></li>
               <li><a href="#proceso" className="nav-link">Proceso</a></li>
             </ul>

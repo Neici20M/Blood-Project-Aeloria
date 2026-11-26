@@ -277,17 +277,6 @@ export const IQUITOS_LOCATIONS = [
     mapsUrl: 'https://maps.google.com/?q=Hospital+III+EsSalud+Iquitos',
     coords: { x: '35%', y: '45%' },
   },
-  {
-    id: 'plaza',
-    name: 'Módulo Móvil Aeloria - Plaza de Armas de Iquitos',
-    type: 'Campaña Itinerante de Colecta Voluntaria',
-    address: 'Frente a la Catedral de Iquitos / Calle Napo',
-    hours: 'Fines de semana y días de campaña: 8:00 a.m. - 2:00 p.m.',
-    phone: 'WhatsApp Aeloria: +51 965 123 456',
-    notes: 'Punto estratégico al aire libre con carpas climatizadas y música ambiental.',
-    mapsUrl: 'https://maps.google.com/?q=Plaza+de+Armas+de+Iquitos',
-    coords: { x: '68%', y: '38%' },
-  },
 ]
 
 export const MOTIVATIONAL_QUOTES = [

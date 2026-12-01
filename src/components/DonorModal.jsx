@@ -55,7 +55,7 @@ export default function DonorModal({ isOpen, onClose }) {
   }
 
   return (
-    <div style={{
+    <div className="donor-modal-overlay" style={{
       position: 'fixed',
       top: 0,
       left: 0,
@@ -75,6 +75,7 @@ export default function DonorModal({ isOpen, onClose }) {
     >
       {/* Contenedor Flotante ("Globo Aparte para el Registro") */}
       <div 
+        className="donor-modal-card"
         style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '28px',
@@ -93,6 +94,7 @@ export default function DonorModal({ isOpen, onClose }) {
         {/* Botón de cierre X */}
         <button
           type="button"
+          className="donor-modal-close"
           onClick={onClose}
           style={{
             position: 'absolute',
@@ -118,7 +120,7 @@ export default function DonorModal({ isOpen, onClose }) {
         </button>
 
         {/* Encabezado del Globo de Registro */}
-        <div style={{ textAlign: 'center', marginBottom: '26px' }}>
+        <div className="donor-modal-header" style={{ textAlign: 'center', marginBottom: '26px' }}>
           <div style={{
             display: 'inline-flex',
             alignItems: 'center',
@@ -143,7 +145,7 @@ export default function DonorModal({ isOpen, onClose }) {
 
         {!submitted ? (
           <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
-            <div style={{
+            <div className="responsive-grid-modal" style={{
               display: 'grid',
               gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
               gap: '16px'

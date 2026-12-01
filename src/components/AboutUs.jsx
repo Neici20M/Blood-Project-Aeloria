@@ -16,7 +16,7 @@ export default function AboutUs() {
           </p>
         </div>
 
-        <div style={{
+        <div className="responsive-grid-2" style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
           gap: '48px',
@@ -91,7 +91,7 @@ export default function AboutUs() {
 
           {/* Columna Derecha: Texto del Wireframe y Botón "CONOCER MÁS" */}
           <div>
-            <div style={{
+            <div className="about-quote-box" style={{
               backgroundColor: '#FFFFFF',
               borderLeft: '6px solid var(--color-blood-red)',
               padding: '26px 30px',
@@ -109,7 +109,7 @@ export default function AboutUs() {
               </p>
             </div>
 
-            <div style={{
+            <div className="about-desc-box" style={{
               backgroundColor: '#FFFFFF',
               borderRadius: '20px',
               padding: '24px 28px',

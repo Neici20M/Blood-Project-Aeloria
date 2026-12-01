@@ -26,7 +26,7 @@ export default function FloatingDonorButton({ onOpenDonorModal }) {
   const percentage = Math.round(scrollRatio * 100)
 
   return (
-    <div style={{
+    <div className="floating-donor-wrapper" style={{
       position: 'fixed',
       top: `${dynamicTopPercent}vh`,
       right: '28px',
@@ -36,6 +36,7 @@ export default function FloatingDonorButton({ onOpenDonorModal }) {
     }}>
       <button
         type="button"
+        className="floating-donor-btn"
         onClick={onOpenDonorModal}
         style={{
           background: 'linear-gradient(135deg, #C1272D 0%, #5C0A1A 100%)',
@@ -100,10 +101,10 @@ export default function FloatingDonorButton({ onOpenDonorModal }) {
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', textAlign: 'left' }}>
-          <span style={{ fontSize: '0.98rem', fontWeight: 800, letterSpacing: '0.01em', lineHeight: 1.1 }}>
+          <span className="floating-donor-title" style={{ fontSize: '0.98rem', fontWeight: 800, letterSpacing: '0.01em', lineHeight: 1.1 }}>
             Quiero ser donante
           </span>
-          <span style={{ fontSize: '0.72rem', opacity: 0.9, fontWeight: 700 }}>
+          <span className="floating-donor-subtext" style={{ fontSize: '0.72rem', opacity: 0.9, fontWeight: 700 }}>
             {percentage}% leído • {isScrollingUp ? '↑ Subiendo' : '↓ Bajando'}
           </span>
         </div>

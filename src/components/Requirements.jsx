@@ -28,7 +28,7 @@ export default function Requirements() {
           </p>
         </div>
 
-        <div style={{
+        <div className="responsive-grid-2" style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
           gap: '40px',
@@ -145,7 +145,7 @@ export default function Requirements() {
           </div>
 
           {/* Columna Derecha: Tarjeta de Evaluación Segura con la imagen de fondo y texto centrado */}
-          <div style={{
+          <div className="eval-segura-card" style={{
             position: 'relative',
             backgroundImage: "url('/evaluacion-segura-bg.jpg')",
             backgroundSize: 'cover',
@@ -165,7 +165,7 @@ export default function Requirements() {
             overflow: 'hidden'
           }}>
             {/* Contenido en el medio de la tarjeta */}
-            <div style={{
+            <div className="eval-segura-inner" style={{
               position: 'relative',
               zIndex: 2,
               display: 'flex',

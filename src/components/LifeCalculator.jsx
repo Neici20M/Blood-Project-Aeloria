@@ -21,7 +21,7 @@ export default function LifeCalculator() {
           </p>
         </div>
 
-        <div style={{
+        <div className="calc-card" style={{
           maxWidth: '850px',
           margin: '0 auto',
           backgroundColor: 'var(--color-white)',
@@ -42,7 +42,7 @@ export default function LifeCalculator() {
               ¿Cuántas veces has donado (o planeas donar este año)?
             </label>
 
-            <div style={{
+            <div className="calc-count-display" style={{
               display: 'inline-block',
               fontSize: '3.2rem',
               fontWeight: 900,
@@ -53,7 +53,7 @@ export default function LifeCalculator() {
               {donationsCount} {donationsCount === 1 ? 'donación' : 'donaciones'}
             </div>
 
-            <div style={{ padding: '0 20px' }}>
+            <div className="calc-slider-wrap" style={{ padding: '0 20px' }}>
               <input 
                 type="range" 
                 min="1" 
@@ -68,7 +68,7 @@ export default function LifeCalculator() {
                   cursor: 'pointer'
                 }}
               />
-              <div style={{
+              <div className="calc-slider-labels" style={{
                 display: 'flex',
                 justifyContent: 'space-between',
                 fontSize: '0.85rem',
@@ -84,14 +84,14 @@ export default function LifeCalculator() {
           </div>
 
           {/* Tarjetas de resultados calculados */}
-          <div style={{
+          <div className="responsive-grid-calc" style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))',
             gap: '20px',
             marginBottom: '32px'
           }}>
             {/* Vidas salvadas */}
-            <div style={{
+            <div className="calc-result-card" style={{
               backgroundColor: '#FFF5F5',
               borderRadius: '20px',
               padding: '24px 18px',
@@ -99,7 +99,7 @@ export default function LifeCalculator() {
               border: '2px solid rgba(193, 39, 45, 0.25)',
               boxShadow: '0 4px 12px rgba(0, 0, 0, 0.04)'
             }}>
-              <div style={{
+              <div className="calc-result-value" style={{
                 fontSize: '2.8rem',
                 fontWeight: 900,
                 color: '#C1272D',
@@ -117,7 +117,7 @@ export default function LifeCalculator() {
             </div>
 
             {/* Mililitros de vida */}
-            <div style={{
+            <div className="calc-result-card" style={{
               backgroundColor: '#F8FAFC',
               borderRadius: '20px',
               padding: '24px 18px',
@@ -125,7 +125,7 @@ export default function LifeCalculator() {
               border: '1.5px solid rgba(0, 0, 0, 0.08)',
               boxShadow: '0 4px 12px rgba(0, 0, 0, 0.04)'
             }}>
-              <div style={{
+              <div className="calc-result-value" style={{
                 fontSize: '2.5rem',
                 fontWeight: 900,
                 color: '#5C0A1A',
@@ -143,7 +143,7 @@ export default function LifeCalculator() {
             </div>
 
             {/* Plaquetas */}
-            <div style={{
+            <div className="calc-result-card" style={{
               backgroundColor: '#F0FDF4',
               borderRadius: '20px',
               padding: '24px 18px',
@@ -151,7 +151,7 @@ export default function LifeCalculator() {
               border: '1.5px solid rgba(34, 197, 94, 0.25)',
               boxShadow: '0 4px 12px rgba(0, 0, 0, 0.04)'
             }}>
-              <div style={{
+              <div className="calc-result-value" style={{
                 fontSize: '2.5rem',
                 fontWeight: 900,
                 color: '#15803D',
@@ -169,7 +169,7 @@ export default function LifeCalculator() {
             </div>
 
             {/* Glóbulos rojos */}
-            <div style={{
+            <div className="calc-result-card" style={{
               backgroundColor: '#FDFBF7',
               borderRadius: '20px',
               padding: '24px 18px',
@@ -177,7 +177,7 @@ export default function LifeCalculator() {
               border: '1.5px solid rgba(0, 0, 0, 0.08)',
               boxShadow: '0 4px 12px rgba(0, 0, 0, 0.04)'
             }}>
-              <div style={{
+              <div className="calc-result-value" style={{
                 fontSize: '2.5rem',
                 fontWeight: 900,
                 color: '#C1272D',

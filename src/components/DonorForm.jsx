@@ -5,7 +5,7 @@ export default function DonorForm({ onOpenDonorModal }) {
     <section id="formulario" className="section-beige" style={{ position: 'relative' }}>
       <div className="container">
         
-        <div style={{
+        <div className="donor-form-card" style={{
           maxWidth: '820px',
           margin: '0 auto',
           backgroundColor: 'var(--color-white)',
@@ -33,7 +33,7 @@ export default function DonorForm({ onOpenDonorModal }) {
             </svg>
           </div>
 
-          <div className="section-badge" style={{ marginBottom: '12px' }}>
+          <div className="section-badge" style={{ marginBottom: '12px', backgroundColor: 'rgba(193, 39, 45, 0.1)', color: 'var(--color-blood-red)', borderColor: 'rgba(193, 39, 45, 0.25)' }}>
             REGISTRO VOLUNTARIO EN VENTANA APARTE
           </div>
 
@@ -55,7 +55,7 @@ export default function DonorForm({ onOpenDonorModal }) {
           <button
             type="button"
             onClick={onOpenDonorModal}
-            className="btn-primary"
+            className="btn-primary donor-form-btn"
             style={{
               padding: '18px 46px',
               fontSize: '1.15rem',

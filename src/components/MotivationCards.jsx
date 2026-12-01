@@ -16,7 +16,7 @@ export default function MotivationCards() {
         </div>
 
         {/* 4 Tarjetas Animadas e Interactivas con microinteracciones */}
-        <div style={{
+        <div className="responsive-grid-cards" style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
           gap: '28px'

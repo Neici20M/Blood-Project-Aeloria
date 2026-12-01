@@ -85,7 +85,7 @@ export default function Navbar() {
             }}
           />
           <div style={{ display: 'flex', flexDirection: 'column' }}>
-            <span style={{
+            <span className="nav-brand-title" style={{
               fontFamily: 'var(--font-display)',
               fontWeight: 800,
               fontSize: '1.2rem',
@@ -95,7 +95,7 @@ export default function Navbar() {
             }}>
               BLOOD PROJECT
             </span>
-            <span style={{
+            <span className="nav-brand-sub" style={{
               fontSize: '0.72rem',
               fontWeight: 700,
               color: 'var(--color-beige)',
@@ -108,7 +108,7 @@ export default function Navbar() {
         </a>
 
         {/* CONTENEDOR DERECHO: BUSCADOR DE 3 PUNTOS (SECCIONES) Y ENLACES */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }} ref={menuRef}>
+        <div className="nav-actions-right" style={{ display: 'flex', alignItems: 'center', gap: '20px' }} ref={menuRef}>
           
           {/* Enlaces principales rápidos en desktop */}
           <nav className="desktop-nav" style={{ display: 'flex', alignItems: 'center' }}>
@@ -129,8 +129,13 @@ export default function Navbar() {
           <div style={{ position: 'relative' }}>
             <button
               type="button"
+              className="sections-trigger-btn"
               onClick={() => setIsSectionsOpen(!isSectionsOpen)}
-              onMouseEnter={() => setIsSectionsOpen(true)}
+              onMouseEnter={() => {
+                if (window.matchMedia('(hover: hover)').matches) {
+                  setIsSectionsOpen(true)
+                }
+              }}
               aria-label="Abrir buscador de secciones de 3 puntos"
               style={{
                 display: 'inline-flex',
@@ -160,6 +165,7 @@ export default function Navbar() {
             {/* PANEL DESPLEGABLE CON BUSCADOR DE SECCIONES (FONDO BLANCO, LETRAS NEGRAS) */}
             {isSectionsOpen && (
               <div 
+                className="sections-dropdown-panel"
                 style={{
                   position: 'absolute',
                   top: 'calc(100% + 12px)',
@@ -326,7 +332,7 @@ export default function Navbar() {
 
       {/* Menú desplegable móvil */}
       {mobileMenuOpen && (
-        <div style={{
+        <div className="mobile-drawer" style={{
           backgroundColor: '#260207',
           borderBottom: '2px solid var(--color-blood-red)',
           padding: '20px 24px',

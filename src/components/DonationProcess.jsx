@@ -21,7 +21,7 @@ export default function DonationProcess() {
           margin: '40px 0 60px 0'
         }}>
           {/* Línea horizontal conectora en blanco translúcido */}
-          <div style={{
+          <div className="process-connector-line" style={{
             position: 'absolute',
             top: '40px',
             left: '12%',
@@ -33,7 +33,7 @@ export default function DonationProcess() {
           }} />
 
           {/* Grid de los 4 pasos dentro de tarjetas blancas elevadas */}
-          <div style={{
+          <div className="responsive-grid-steps" style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
             gap: '24px',
@@ -130,7 +130,7 @@ export default function DonationProcess() {
           justifyContent: 'center',
           marginTop: '60px'
         }}>
-          <div style={{
+          <div className="heart-cta-card" style={{
             position: 'relative',
             width: '100%',
             maxWidth: '520px',
@@ -192,10 +192,10 @@ export default function DonationProcess() {
             </div>
 
             {/* Espacio central transparente que deja lucir la pintura del corazón */}
-            <div style={{ flexGrow: 1, minHeight: '130px' }} />
+            <div className="heart-cta-spacer" style={{ flexGrow: 1, minHeight: '130px' }} />
 
             {/* Contenido Inferior con fondo claro para lectura perfecta */}
-            <div style={{
+            <div className="heart-cta-bottom" style={{
               position: 'relative',
               zIndex: 2,
               textAlign: 'center',

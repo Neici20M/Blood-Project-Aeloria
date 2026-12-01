@@ -6,7 +6,7 @@ export default function Footer() {
   }
 
   return (
-    <footer style={{
+    <footer className="site-footer" style={{
       backgroundColor: '#1E0105',
       borderTop: '1px solid rgba(255, 255, 255, 0.15)',
       paddingTop: '70px',
@@ -16,7 +16,7 @@ export default function Footer() {
       <div className="container">
         
         {/* Wireframe Sección 8: PIE DE PÁGINA */}
-        <div style={{
+        <div className="responsive-grid-footer" style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
           gap: '40px',

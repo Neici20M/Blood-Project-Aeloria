@@ -5,6 +5,7 @@ export default function SolucionYSolidaridad() {
   return (
     <section 
       id="solucion-y-solidaridad" 
+      className="solucion-section"
       style={{ 
         paddingTop: '85px', 
         paddingBottom: '95px',
@@ -25,7 +26,7 @@ export default function SolucionYSolidaridad() {
         {/* =========================================================================
             PARTE 1: LAS 3 TARJETAS PRINCIPALES DE IMPACTO (FONDO CLARO, LETRAS NEGRAS)
            ========================================================================= */}
-        <div style={{
+        <div className="responsive-grid-cards" style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
           gap: '26px',
@@ -196,7 +197,7 @@ export default function SolucionYSolidaridad() {
         {/* =========================================================================
             PARTE 2: LA CIENCIA DEL FRACCIONAMIENTO (FONDO CLARO, LETRAS NEGRAS)
            ========================================================================= */}
-        <div style={{
+        <div className="solucion-fracc-box" style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '26px',
           padding: '40px 34px',
@@ -227,7 +228,7 @@ export default function SolucionYSolidaridad() {
             </p>
           </div>
 
-          <div style={{
+          <div className="responsive-grid-cards" style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
             gap: '22px'

@@ -27,7 +27,7 @@ export default function App() {
   }
 
   return (
-    <div className="app-container" style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+    <div className="app-container" style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', overflowX: 'clip', width: '100%' }}>
       {/* 1. Menú fijo arriba con Buscador de 3 Puntos */}
       <Navbar />
 

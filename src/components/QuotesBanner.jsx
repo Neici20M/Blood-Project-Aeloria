@@ -18,7 +18,7 @@ export default function QuotesBanner() {
     <section className="section-white" style={{ position: 'relative', overflow: 'hidden' }}>
       <div className="container">
         
-        <div style={{
+        <div className="quotes-card" style={{
           backgroundColor: 'var(--color-wine-red)',
           borderRadius: '32px',
           padding: '54px 40px',
@@ -28,7 +28,7 @@ export default function QuotesBanner() {
           textAlign: 'center'
         }}>
           {/* Símbolo de comillas gigante decorativo */}
-          <div style={{
+          <div className="quotes-decor-mark" style={{
             position: 'absolute',
             top: '20px',
             left: '30px',

@@ -47,6 +47,10 @@
   --transition-bounce: 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
 /* ==========================================================================
    CURSOR PERSONALIZADO: BOLSA DE SANGRE (CLÍNICA Y DETALLADA)
    ========================================================================== */
@@ -71,7 +75,7 @@ html {
 }
 
 body {
-  overflow-x: hidden;
+  overflow-x: clip;
   background: radial-gradient(circle at 50% 0%, #4D0613 0%, #36030B 50%, #200106 100%);
   background-attachment: fixed;
   color: #FFFFFF;
@@ -365,25 +369,379 @@ button {
 }
 
 /* Responsive */
+@media (min-width: 993px) {
+  .mobile-drawer {
+    display: none !important;
+  }
+}
+
 @media (max-width: 992px) {
   .section-title {
     font-size: 2.1rem;
   }
+  .desktop-nav,
   .nav-links {
-    display: none;
+    display: none !important;
+  }
+  .mobile-toggle-btn {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
   }
 }
 
-@media (max-width: 768px) {
-  .section-title {
-    font-size: 1.8rem;
+/* En pantallas medianas/chicas al achicar la ventana de PC (<= 1100px),
+   anclar el botón flotante abajo para no tapar el texto central */
+@media (max-width: 1100px) {
+  .floating-donor-wrapper {
+    top: auto !important;
+    bottom: 16px !important;
+    right: 16px !important;
+    transform: none !important;
   }
+  .floating-donor-btn {
+    padding: 9px 16px 9px 10px !important;
+    gap: 8px !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+  }
+  .floating-donor-subtext {
+    display: none !important;
+  }
+  .floating-donor-title {
+    font-size: 0.86rem !important;
+  }
+  .site-footer {
+    padding-bottom: 92px !important;
+  }
+}
+
+/* Adaptación exclusiva para vista de celular (<= 768px) sin alterar computadora */
+@media (max-width: 768px) {
+  html, body {
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .section-beige,
+  .section-light,
+  .section-white {
+    padding: 56px 0;
+  }
+
+  .section-header {
+    margin-bottom: 32px;
+  }
+
+  .section-title {
+    font-size: 1.65rem;
+    line-height: 1.22;
+  }
+
+  .section-subtitle {
+    font-size: 0.98rem;
+    line-height: 1.55;
+  }
+
   .btn-primary, .btn-secondary {
-    padding: 12px 24px;
-    font-size: 0.95rem;
+    padding: 12px 20px !important;
+    font-size: 0.94rem !important;
     width: 100%;
   }
+
+  .card-white {
+    padding: 22px 18px !important;
+  }
+
+  /* Navbar móvil */
   .nav-container {
-    height: 70px;
+    height: 68px !important;
+  }
+  .nav-logo {
+    gap: 10px !important;
+  }
+  .nav-logo img {
+    width: 38px !important;
+    height: 38px !important;
+  }
+  .nav-brand-title {
+    font-size: 1rem !important;
+  }
+  .nav-brand-sub {
+    font-size: 0.62rem !important;
+    letter-spacing: 0.08em !important;
+  }
+  .nav-actions-right {
+    gap: 8px !important;
+  }
+  .sections-trigger-btn {
+    padding: 7px 12px !important;
+    font-size: 0.82rem !important;
+    gap: 6px !important;
+  }
+  .sections-dropdown-panel {
+    position: fixed !important;
+    top: 74px !important;
+    left: 12px !important;
+    right: 12px !important;
+    width: auto !important;
+    max-width: none !important;
+    max-height: calc(100vh - 96px) !important;
+    padding: 16px !important;
+  }
+  .mobile-drawer {
+    max-height: calc(100vh - 68px);
+    overflow-y: auto;
+  }
+
+  /* Grillas fluidas en 1 columna para que no desborden ni tapen contenido */
+  .hero-grid,
+  .responsive-grid-2,
+  .responsive-grid-cards,
+  .responsive-grid-steps,
+  .responsive-grid-footer,
+  .responsive-grid-modal {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+
+  /* Hero móvil */
+  .hero-section {
+    padding-top: 98px !important;
+    padding-bottom: 56px !important;
+  }
+  .hero-title {
+    font-size: 1.95rem !important;
+    line-height: 1.15 !important;
+  }
+  .hero-subtitle {
+    font-size: 1.02rem !important;
+    margin-bottom: 24px !important;
+  }
+  .hero-actions {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+  .hero-stats {
+    gap: 14px !important;
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+    margin-top: 26px !important;
+    padding-top: 18px !important;
+  }
+  .hero-stats-divider {
+    display: none !important;
+  }
+  .hero-card {
+    padding: 24px 18px !important;
+    border-radius: 24px !important;
+    max-width: 100% !important;
+    overflow: hidden;
+  }
+  .hero-card img {
+    max-width: 240px !important;
+  }
+
+  /* Sobre nosotros móvil */
+  .about-quote-box {
+    padding: 20px 18px !important;
+    border-radius: 0 16px 16px 0 !important;
+  }
+  .about-quote-box p {
+    font-size: 1.04rem !important;
+    line-height: 1.55 !important;
+  }
+  .about-desc-box {
+    padding: 18px !important;
+  }
+
+  /* Problemática y Solución móvil */
+  .problematic-section,
+  .solucion-section {
+    padding-top: 56px !important;
+    padding-bottom: 56px !important;
+  }
+  .problematic-epi-box,
+  .solucion-fracc-box {
+    padding: 24px 16px !important;
+    border-radius: 20px !important;
+  }
+  .problematic-epi-box h3,
+  .solucion-fracc-box h3 {
+    font-size: 1.35rem !important;
+  }
+  .problematic-detail-card {
+    padding: 18px 16px !important;
+  }
+  .disease-tab-btn {
+    font-size: 0.82rem !important;
+    padding: 8px 14px !important;
+  }
+
+  /* Calculadora móvil */
+  .calc-card {
+    padding: 24px 16px !important;
+    border-radius: 22px !important;
+  }
+  .calc-count-display {
+    font-size: 2.1rem !important;
+  }
+  .calc-slider-wrap {
+    padding: 0 4px !important;
+  }
+  .calc-slider-labels {
+    font-size: 0.72rem !important;
+    gap: 8px !important;
+  }
+  .responsive-grid-calc {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px !important;
+  }
+  .calc-result-card {
+    padding: 16px 10px !important;
+    border-radius: 16px !important;
+  }
+  .calc-result-value {
+    font-size: 1.75rem !important;
+  }
+
+  /* Mitos vs Realidad 3D móvil */
+  .myths-section {
+    padding-top: 56px !important;
+    padding-bottom: 60px !important;
+  }
+  .myths-section h2 {
+    font-size: 1.65rem !important;
+  }
+  .myth-card-face {
+    padding: 22px 18px !important;
+    border-radius: 20px !important;
+  }
+
+  /* Requisitos y Evaluación Segura móvil */
+  .eval-segura-card {
+    padding: 26px 14px !important;
+    min-height: 440px !important;
+    border-radius: 22px !important;
+  }
+  .eval-segura-inner {
+    background-color: rgba(255, 255, 255, 0.88);
+    padding: 20px 14px;
+    border-radius: 18px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  }
+  .eval-segura-inner h4 {
+    font-size: 1.35rem !important;
+  }
+
+  /* Proceso de donación y corazón móvil */
+  .process-connector-line {
+    display: none !important;
+  }
+  .heart-cta-card {
+    aspect-ratio: auto !important;
+    min-height: 540px !important;
+    padding: 24px 16px !important;
+    border-radius: 24px !important;
+  }
+  .heart-cta-spacer {
+    min-height: 150px !important;
+  }
+  .heart-cta-bottom {
+    padding: 18px 14px !important;
+    border-radius: 18px !important;
+  }
+  .heart-cta-bottom p {
+    font-size: 0.94rem !important;
+    margin-bottom: 14px !important;
+  }
+
+  /* Formulario y Modal móvil */
+  .donor-form-card {
+    padding: 28px 16px !important;
+    border-radius: 22px !important;
+  }
+  .donor-form-card h2 {
+    font-size: 1.55rem !important;
+  }
+  .donor-form-card p {
+    font-size: 0.98rem !important;
+  }
+  .donor-form-btn {
+    padding: 14px 20px !important;
+    font-size: 0.96rem !important;
+  }
+  .donor-modal-overlay {
+    padding: 10px !important;
+    align-items: flex-start !important;
+  }
+  .donor-modal-card {
+    padding: 24px 16px !important;
+    border-radius: 20px !important;
+    max-height: 94vh !important;
+    margin: auto 0;
+  }
+  .donor-modal-close {
+    top: 12px !important;
+    right: 12px !important;
+    width: 34px !important;
+    height: 34px !important;
+    font-size: 1rem !important;
+  }
+  .donor-modal-header {
+    padding-top: 26px !important;
+  }
+  .donor-modal-header h3 {
+    font-size: 1.35rem !important;
+  }
+
+  /* Frases motivadoras móvil */
+  .quotes-card {
+    padding: 36px 18px !important;
+    border-radius: 22px !important;
+  }
+  .quotes-decor-mark {
+    font-size: 4.5rem !important;
+    top: 8px !important;
+    left: 14px !important;
+  }
+
+  /* Botón flotante móvil: anclado abajo sin tapar el centro del contenido */
+  .floating-donor-wrapper {
+    top: auto !important;
+    bottom: 14px !important;
+    right: 14px !important;
+    transform: none !important;
+  }
+  .floating-donor-btn {
+    padding: 8px 14px 8px 8px !important;
+    gap: 8px !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+  }
+  .floating-donor-subtext {
+    display: none !important;
+  }
+  .floating-donor-title {
+    font-size: 0.84rem !important;
+  }
+
+  /* Footer móvil con espacio inferior para que el botón flotante no tape créditos */
+  .site-footer {
+    padding-top: 48px !important;
+    padding-bottom: 92px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .responsive-grid-calc {
+    grid-template-columns: 1fr !important;
+  }
+  .nav-brand-sub {
+    display: none !important;
   }
 }

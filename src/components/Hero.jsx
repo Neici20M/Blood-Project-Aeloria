@@ -2,7 +2,7 @@ import React from 'react'
 
 export default function Hero({ onOpenDonorModal }) {
   return (
-    <section id="inicio" style={{
+    <section id="inicio" className="hero-section" style={{
       paddingTop: '140px',
       paddingBottom: '90px',
       position: 'relative',
@@ -20,7 +20,7 @@ export default function Hero({ onOpenDonorModal }) {
         pointerEvents: 'none'
       }} />
 
-      <div className="container" style={{
+      <div className="container hero-grid" style={{
         display: 'grid',
         gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
         gap: '48px',
@@ -71,7 +71,7 @@ export default function Hero({ onOpenDonorModal }) {
           </h2>
 
           {/* TITULAR DEL WIREFRAME: DONAR SANGRE ES SALVAR VIDAS */}
-          <h1 style={{
+          <h1 className="hero-title" style={{
             fontSize: 'clamp(2.5rem, 5vw, 3.8rem)',
             fontWeight: 900,
             color: '#FFFFFF',
@@ -84,7 +84,7 @@ export default function Hero({ onOpenDonorModal }) {
           </h1>
 
           {/* FRASE MOTIVADORA BREVE DEL WIREFRAME */}
-          <p style={{
+          <p className="hero-subtitle" style={{
             fontSize: '1.2rem',
             color: 'var(--color-beige)',
             lineHeight: 1.6,
@@ -95,7 +95,7 @@ export default function Hero({ onOpenDonorModal }) {
           </p>
 
           {/* BOTONES PRINCIPALES DE EXPLORACIÓN DE INFORMACIÓN */}
-          <div style={{
+          <div className="hero-actions" style={{
             display: 'flex',
             flexWrap: 'wrap',
             gap: '16px',
@@ -146,7 +146,7 @@ export default function Hero({ onOpenDonorModal }) {
           </div>
 
           {/* Indicador de impacto rápido */}
-          <div style={{
+          <div className="hero-stats" style={{
             marginTop: '36px',
             display: 'flex',
             alignItems: 'center',
@@ -158,12 +158,12 @@ export default function Hero({ onOpenDonorModal }) {
               <span style={{ display: 'block', fontSize: '1.6rem', fontWeight: 900, color: '#FFFFFF' }}>450 ml</span>
               <span style={{ fontSize: '0.85rem', color: 'var(--color-beige)', fontWeight: 600 }}>Solo 10 minutos</span>
             </div>
-            <div style={{ width: '1px', height: '36px', backgroundColor: 'rgba(255, 255, 255, 0.2)' }} />
+            <div className="hero-stats-divider" style={{ width: '1px', height: '36px', backgroundColor: 'rgba(255, 255, 255, 0.2)' }} />
             <div>
               <span style={{ display: 'block', fontSize: '1.6rem', fontWeight: 900, color: 'var(--color-beige)' }}>3 Vidas</span>
               <span style={{ fontSize: '0.85rem', color: 'var(--color-beige)', fontWeight: 600 }}>Salvas por donación</span>
             </div>
-            <div style={{ width: '1px', height: '36px', backgroundColor: 'rgba(255, 255, 255, 0.2)' }} />
+            <div className="hero-stats-divider" style={{ width: '1px', height: '36px', backgroundColor: 'rgba(255, 255, 255, 0.2)' }} />
             <div>
               <span style={{ display: 'block', fontSize: '1.6rem', fontWeight: 900, color: '#FFFFFF' }}>100%</span>
               <span style={{ fontSize: '0.85rem', color: 'var(--color-beige)', fontWeight: 600 }}>Seguro y estéril</span>
@@ -179,7 +179,7 @@ export default function Hero({ onOpenDonorModal }) {
           alignItems: 'center'
         }}>
           {/* Tarjeta contenedora de la imagen principal */}
-          <div className="card-white" style={{
+          <div className="card-white hero-card" style={{
             width: '100%',
             maxWidth: '480px',
             padding: '36px 28px',

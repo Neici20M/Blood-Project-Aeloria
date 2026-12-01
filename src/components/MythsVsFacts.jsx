@@ -29,6 +29,7 @@ export default function MythsVsFacts() {
   return (
     <section 
       id="mitos" 
+      className="myths-section"
       style={{ 
         paddingTop: '90px', 
         paddingBottom: '100px',
@@ -136,7 +137,7 @@ export default function MythsVsFacts() {
         </div>
 
         {/* Grid de Tarjetas 3D Giratorias (Flip Cards) */}
-        <div style={{
+        <div className="responsive-grid-cards" style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(310px, 1fr))',
           gap: '28px'
@@ -158,8 +159,9 @@ export default function MythsVsFacts() {
                 aria-label={`Tarjeta ${item.id}: ${item.myth}. Haz clic para girar.`}
                 onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') toggleFlip(item.id) }}
               >
-                {/* Contenedor Interior 3D */}
+                {/* Contenedor Interior 3D usando Grid para adaptar altura sin recortar texto */}
                 <div style={{
+                  display: 'grid',
                   position: 'relative',
                   width: '100%',
                   height: '100%',
@@ -171,12 +173,12 @@ export default function MythsVsFacts() {
                   {/* ========================================================
                       CARA FRONTAL: EL MITO (Tarjeta Blanca de Alto Contraste)
                      ======================================================== */}
-                  <div style={{
-                    position: 'absolute',
-                    top: 0,
-                    left: 0,
+                  <div className="myth-card-face" style={{
+                    gridArea: '1 / 1',
                     width: '100%',
                     height: '100%',
+                    minHeight: '290px',
+                    transform: 'rotateY(0deg)',
                     backfaceVisibility: 'hidden',
                     WebkitBackfaceVisibility: 'hidden',
                     backgroundColor: 'var(--color-white)',
@@ -264,12 +266,11 @@ export default function MythsVsFacts() {
                   {/* ========================================================
                       CARA TRASERA: LA REALIDAD (FONDO CLARO, LETRAS NEGRAS)
                      ======================================================== */}
-                  <div style={{
-                    position: 'absolute',
-                    top: 0,
-                    left: 0,
+                  <div className="myth-card-face" style={{
+                    gridArea: '1 / 1',
                     width: '100%',
                     height: '100%',
+                    minHeight: '290px',
                     backfaceVisibility: 'hidden',
                     WebkitBackfaceVisibility: 'hidden',
                     transform: 'rotateY(180deg)',

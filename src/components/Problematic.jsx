@@ -5,7 +5,7 @@ export default function Problematic() {
   const [selectedDisease, setSelectedDisease] = useState(0)
 
   return (
-    <section id="problematica" style={{ paddingTop: '85px', paddingBottom: '90px' }}>
+    <section id="problematica" className="problematic-section" style={{ paddingTop: '85px', paddingBottom: '90px' }}>
       <div className="container">
         
         {/* Cabecera de la sección */}
@@ -20,7 +20,7 @@ export default function Problematic() {
         {/* =========================================================================
             PARTE 1: TARJETAS DE ESTADÍSTICAS CIENTÍFICAS (FONDO BLANCO, LETRAS NEGRAS)
            ========================================================================= */}
-        <div style={{
+        <div className="responsive-grid-cards" style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
           gap: '22px',
@@ -90,7 +90,7 @@ export default function Problematic() {
         {/* =========================================================================
             PARTE 2: ENFERMEDADES FRECUENTES EN LORETO (FONDO BLANCO, LETRAS NEGRAS)
            ========================================================================= */}
-        <div style={{
+        <div className="problematic-epi-box" style={{
           backgroundColor: '#FFFFFF',
           borderRadius: '26px',
           padding: '38px 30px',
@@ -133,6 +133,7 @@ export default function Problematic() {
               <button
                 key={idx}
                 type="button"
+                className="disease-tab-btn"
                 onClick={() => setSelectedDisease(idx)}
                 style={{
                   padding: '10px 18px',
@@ -153,7 +154,7 @@ export default function Problematic() {
           </div>
 
           {/* Tarjeta de detalle de la enfermedad seleccionada con texto negro super legible */}
-          <div style={{
+          <div className="responsive-grid-2 problematic-detail-card" style={{
             backgroundColor: '#FDFBF7',
             borderRadius: '20px',
             padding: '30px',

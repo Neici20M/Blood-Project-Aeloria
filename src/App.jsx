@@ -6,6 +6,7 @@ import Problematic from './components/Problematic'
 import SolucionYSolidaridad from './components/SolucionYSolidaridad'
 import MotivationCards from './components/MotivationCards'
 import MythsVsFacts from './components/MythsVsFacts'
+import BloodSimulator from './components/BloodSimulator'
 import Requirements from './components/Requirements'
 import DonationProcess from './components/DonationProcess'
 import LifeCalculator from './components/LifeCalculator'
@@ -29,7 +30,7 @@ export default function App() {
   return (
     <div className="app-container" style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', overflowX: 'clip', width: '100%' }}>
       {/* 1. Menú fijo arriba con Buscador de 3 Puntos */}
-      <Navbar />
+      <Navbar onOpenDonorModal={handleOpenDonorModal} />
 
       <main style={{ flexGrow: 1 }}>
         {/* 2. Hero principal: Blood project: Aeloria */}
@@ -53,7 +54,10 @@ export default function App() {
         {/* 8. Mitos y verdades interactivo en 3D */}
         <MythsVsFacts />
 
-        {/* 9. Requisitos para donar (checklist interactivo) */}
+        {/* 9. Simulador clínico interactivo de tipificación y transfusión */}
+        <BloodSimulator />
+
+        {/* 10. Requisitos para donar (checklist interactivo) */}
         <Requirements />
 
         {/* 10. Proceso de donación en 4 pasos */}

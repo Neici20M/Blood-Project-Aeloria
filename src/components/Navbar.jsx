@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react'
 
-export default function Navbar() {
+export default function Navbar({ onOpenDonorModal }) {
   const [scrolled, setScrolled] = useState(false)
   const [isSectionsOpen, setIsSectionsOpen] = useState(false)
   const [searchQuery, setSearchQuery] = useState('')
@@ -37,6 +37,7 @@ export default function Navbar() {
     { id: 'calculadora', title: 'Calculadora de vidas', icon: '🧮', desc: 'Calcula en tiempo real el impacto de tus donaciones' },
     { id: 'motivacion', title: 'Motivación para donar', icon: '💡', desc: '4 razones biológicas y humanas para donar hoy' },
     { id: 'mitos', title: 'Mitos vs Realidad', icon: '⚖️', desc: 'Tarjetas 3D interactivas con evidencia médica' },
+    { id: 'simulador', title: 'Simulador Clínico', icon: '🧪', desc: 'Retos de tipificación y transfusión en urgencias' },
     { id: 'requisitos', title: 'Requisitos para donar', icon: '📋', desc: 'Autotest y checklist de aptitud física' },
     { id: 'proceso', title: 'Proceso de donación', icon: '🔄', desc: 'Los 4 pasos clínicos seguros y sin dolor' },
     { id: 'formulario', title: 'Registro de Donante', icon: '✍️', desc: 'Globo de registro voluntario y carnet digital' },
@@ -112,13 +113,14 @@ export default function Navbar() {
           
           {/* Enlaces principales rápidos en desktop */}
           <nav className="desktop-nav" style={{ display: 'flex', alignItems: 'center' }}>
-            <ul className="nav-links" style={{ display: 'flex', listStyle: 'none', gap: '22px', margin: 0, padding: 0 }}>
+            <ul className="nav-links" style={{ display: 'flex', listStyle: 'none', gap: '18px', margin: 0, padding: 0 }}>
               <li><a href="#inicio" className="nav-link">Inicio</a></li>
               <li><a href="#sobre-nosotros" className="nav-link">Nosotros</a></li>
               <li><a href="#problematica" className="nav-link">Problemática</a></li>
               <li><a href="#solucion-y-solidaridad" className="nav-link">Solución</a></li>
               <li><a href="#calculadora" className="nav-link">Calculadora</a></li>
               <li><a href="#mitos" className="nav-link">Mitos</a></li>
+              <li><a href="#simulador" className="nav-link">Simulador</a></li>
               <li><a href="#proceso" className="nav-link">Proceso</a></li>
             </ul>
           </nav>
@@ -351,6 +353,19 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
+          {onOpenDonorModal && (
+            <button
+              type="button"
+              onClick={() => {
+                setMobileMenuOpen(false)
+                onOpenDonorModal()
+              }}
+              className="btn-primary"
+              style={{ marginTop: '16px', width: '100%' }}
+            >
+              🩸 Quiero ser donante
+            </button>
+          )}
         </div>
       )}
     </header>

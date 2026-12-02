@@ -26,7 +26,7 @@
   --color-beige: #F5EEDD;
   --color-beige-light: #FAF6EE;
   --color-border-dark: rgba(245, 238, 221, 0.2);
-  
+
   --font-main: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
 
@@ -47,18 +47,30 @@
   --transition-bounce: 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 /* ==========================================================================
    CURSOR PERSONALIZADO: BOLSA DE SANGRE (CLÍNICA Y DETALLADA)
    ========================================================================== */
-html, body, * {
+html,
+body,
+* {
   cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><rect x='13' y='1' width='6' height='4' rx='1.5' fill='%23FFFFFF' stroke='%23333333' stroke-width='0.8'/><circle cx='16' cy='3' r='1' fill='%23333333'/><path d='M8 5 L24 5 C26 5, 27 6, 27 9 L27 23 C27 26, 25 27, 23 27 L9 27 C7 27, 5 26, 5 23 L5 9 C5 6, 6 5, 8 5 Z' fill='%23C1272D' stroke='%23FFFFFF' stroke-width='1.5'/><path d='M6 11 Q16 14 26 11 L26 23 C26 25.5 24.5 26.5 22.5 26.5 L9.5 26.5 C7.5 26.5 6 25.5 6 23 Z' fill='%23800816'/><rect x='10' y='8' width='12' height='7' rx='1' fill='%23FFFFFF' opacity='0.95'/><path d='M16 9.5 L16 13.5 M14 11.5 L18 11.5' stroke='%23C1272D' stroke-width='1.3' stroke-linecap='round'/><path d='M7 8 L7 22' stroke='%23FFFFFF' stroke-width='1.2' stroke-linecap='round' opacity='0.6'/><rect x='9' y='27' width='2.5' height='3' fill='%23FFFFFF' stroke='%23C1272D' stroke-width='0.5'/><rect x='14.5' y='27' width='3' height='4' fill='%23FFFFFF' stroke='%23C1272D' stroke-width='0.5'/><rect x='20.5' y='27' width='2.5' height='3' fill='%23FFFFFF' stroke='%23C1272D' stroke-width='0.5'/></svg>") 16 2, auto;
 }
 
-button, a, select, input, [role="button"], label, .btn-primary, .btn-secondary, .card-white {
+button,
+a,
+select,
+input,
+[role="button"],
+label,
+.btn-primary,
+.btn-secondary,
+.card-white {
   cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><rect x='13' y='1' width='6' height='4' rx='1.5' fill='%23FFFFFF' stroke='%23FFFFFF' stroke-width='0.8'/><circle cx='16' cy='3' r='1' fill='%23E5252D'/><path d='M8 5 L24 5 C26 5, 27 6, 27 9 L27 23 C27 26, 25 27, 23 27 L9 27 C7 27, 5 26, 5 23 L5 9 C5 6, 6 5, 8 5 Z' fill='%23E5252D' stroke='%23FFFFFF' stroke-width='1.8'/><path d='M6 11 Q16 14 26 11 L26 23 C26 25.5 24.5 26.5 22.5 26.5 L9.5 26.5 C7.5 26.5 6 25.5 6 23 Z' fill='%23A10A1A'/><rect x='10' y='8' width='12' height='7' rx='1' fill='%23FFFFFF'/><path d='M16 9.5 L16 13.5 M14 11.5 L18 11.5' stroke='%23E5252D' stroke-width='1.4' stroke-linecap='round'/><path d='M7 8 L7 22' stroke='%23FFFFFF' stroke-width='1.3' stroke-linecap='round' opacity='0.85'/><rect x='9' y='27' width='2.5' height='3' fill='%23FFFFFF'/><rect x='14.5' y='27' width='3' height='4' fill='%23FFFFFF'/><rect x='20.5' y='27' width='2.5' height='3' fill='%23FFFFFF'/></svg>") 16 2, pointer !important;
 }
 
@@ -82,7 +94,12 @@ body {
 }
 
 /* Tipografía en toda la página */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-display);
   font-weight: 700;
   line-height: 1.2;
@@ -258,7 +275,12 @@ button {
   color: #222222 !important;
 }
 
-.card-white h1, .card-white h2, .card-white h3, .card-white h4, .card-white h5, .card-white h6 {
+.card-white h1,
+.card-white h2,
+.card-white h3,
+.card-white h4,
+.card-white h5,
+.card-white h6 {
   color: #111111 !important;
 }
 
@@ -267,6 +289,7 @@ button {
     opacity: 0;
     transform: translateY(-8px) scale(0.98);
   }
+
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
@@ -348,11 +371,25 @@ button {
 
 /* Animaciones y utilidades */
 @keyframes pulseHeart {
-  0% { transform: scale(1); }
-  14% { transform: scale(1.08); }
-  28% { transform: scale(1); }
-  42% { transform: scale(1.12); }
-  70% { transform: scale(1); }
+  0% {
+    transform: scale(1);
+  }
+
+  14% {
+    transform: scale(1.08);
+  }
+
+  28% {
+    transform: scale(1);
+  }
+
+  42% {
+    transform: scale(1.12);
+  }
+
+  70% {
+    transform: scale(1);
+  }
 }
 
 .animate-pulse-heart {
@@ -360,8 +397,15 @@ button {
 }
 
 @keyframes floatGentle {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-8px); }
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
 }
 
 .animate-float {
@@ -379,10 +423,12 @@ button {
   .section-title {
     font-size: 2.1rem;
   }
+
   .desktop-nav,
   .nav-links {
     display: none !important;
   }
+
   .mobile-toggle-btn {
     display: inline-flex !important;
     align-items: center;
@@ -399,27 +445,56 @@ button {
     right: 16px !important;
     transform: none !important;
   }
+
   .floating-donor-btn {
     padding: 9px 16px 9px 10px !important;
     gap: 8px !important;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
   }
+
   .floating-donor-subtext {
     display: none !important;
   }
+
   .floating-donor-title {
     font-size: 0.86rem !important;
   }
+
   .site-footer {
     padding-bottom: 92px !important;
   }
 }
 
+section[id],
+footer {
+  scroll-margin-top: 90px;
+}
+
 /* Adaptación exclusiva para vista de celular (<= 768px) sin alterar computadora */
 @media (max-width: 768px) {
-  html, body {
+
+  html,
+  body {
     overflow-x: clip;
     max-width: 100%;
+  }
+
+  body {
+    background-attachment: scroll !important;
+  }
+
+  section[id],
+  footer {
+    scroll-margin-top: 76px;
+  }
+
+  .section-badge {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .mobile-donor-btn {
+    display: inline-flex !important;
   }
 
   .container {
@@ -446,7 +521,8 @@ button {
     line-height: 1.55;
   }
 
-  .btn-primary, .btn-secondary {
+  .btn-primary,
+  .btn-secondary {
     padding: 12px 20px !important;
     font-size: 0.94rem !important;
     width: 100%;
@@ -460,28 +536,37 @@ button {
   .nav-container {
     height: 68px !important;
   }
+
   .nav-logo {
     gap: 10px !important;
   }
+
   .nav-logo img {
     width: 38px !important;
     height: 38px !important;
   }
+
   .nav-brand-title {
-    font-size: 1rem !important;
+    font-size: 0.9rem !important;
+    white-space: nowrap;
   }
+
   .nav-brand-sub {
-    font-size: 0.62rem !important;
-    letter-spacing: 0.08em !important;
+    font-size: 0.6rem !important;
+    letter-spacing: 0.06em !important;
+    white-space: nowrap;
   }
+
   .nav-actions-right {
-    gap: 8px !important;
-  }
-  .sections-trigger-btn {
-    padding: 7px 12px !important;
-    font-size: 0.82rem !important;
     gap: 6px !important;
   }
+
+  .sections-trigger-btn {
+    padding: 6px 10px !important;
+    font-size: 0.78rem !important;
+    gap: 5px !important;
+  }
+
   .sections-dropdown-panel {
     position: fixed !important;
     top: 74px !important;
@@ -492,6 +577,7 @@ button {
     max-height: calc(100vh - 96px) !important;
     padding: 16px !important;
   }
+
   .mobile-drawer {
     max-height: calc(100vh - 68px);
     overflow-y: auto;
@@ -513,35 +599,51 @@ button {
     padding-top: 98px !important;
     padding-bottom: 56px !important;
   }
+
   .hero-title {
     font-size: 1.95rem !important;
     line-height: 1.15 !important;
   }
+
   .hero-subtitle {
     font-size: 1.02rem !important;
     margin-bottom: 24px !important;
   }
+
   .hero-actions {
     flex-direction: column !important;
     align-items: stretch !important;
     gap: 12px !important;
   }
+
   .hero-stats {
-    gap: 14px !important;
-    flex-wrap: wrap !important;
-    justify-content: space-between !important;
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 8px !important;
+    text-align: center;
     margin-top: 26px !important;
     padding-top: 18px !important;
   }
+
+  .hero-stats span:first-child {
+    font-size: 1.25rem !important;
+  }
+
+  .hero-stats span:last-child {
+    font-size: 0.74rem !important;
+  }
+
   .hero-stats-divider {
     display: none !important;
   }
+
   .hero-card {
     padding: 24px 18px !important;
     border-radius: 24px !important;
     max-width: 100% !important;
     overflow: hidden;
   }
+
   .hero-card img {
     max-width: 240px !important;
   }
@@ -551,10 +653,12 @@ button {
     padding: 20px 18px !important;
     border-radius: 0 16px 16px 0 !important;
   }
+
   .about-quote-box p {
     font-size: 1.04rem !important;
     line-height: 1.55 !important;
   }
+
   .about-desc-box {
     padding: 18px !important;
   }
@@ -565,18 +669,22 @@ button {
     padding-top: 56px !important;
     padding-bottom: 56px !important;
   }
+
   .problematic-epi-box,
   .solucion-fracc-box {
     padding: 24px 16px !important;
     border-radius: 20px !important;
   }
+
   .problematic-epi-box h3,
   .solucion-fracc-box h3 {
     font-size: 1.35rem !important;
   }
+
   .problematic-detail-card {
     padding: 18px 16px !important;
   }
+
   .disease-tab-btn {
     font-size: 0.82rem !important;
     padding: 8px 14px !important;
@@ -587,24 +695,30 @@ button {
     padding: 24px 16px !important;
     border-radius: 22px !important;
   }
+
   .calc-count-display {
     font-size: 2.1rem !important;
   }
+
   .calc-slider-wrap {
     padding: 0 4px !important;
   }
+
   .calc-slider-labels {
     font-size: 0.72rem !important;
     gap: 8px !important;
   }
+
   .responsive-grid-calc {
     grid-template-columns: repeat(2, 1fr) !important;
     gap: 12px !important;
   }
+
   .calc-result-card {
     padding: 16px 10px !important;
     border-radius: 16px !important;
   }
+
   .calc-result-value {
     font-size: 1.75rem !important;
   }
@@ -614,12 +728,90 @@ button {
     padding-top: 56px !important;
     padding-bottom: 60px !important;
   }
+
   .myths-section h2 {
     font-size: 1.65rem !important;
   }
+
   .myth-card-face {
     padding: 22px 18px !important;
     border-radius: 20px !important;
+  }
+
+  /* Simulador clínico móvil */
+  .sim-main-card {
+    padding: 20px 14px !important;
+    border-radius: 22px !important;
+  }
+
+  .sim-patient-banner {
+    padding: 18px 16px !important;
+    border-radius: 16px !important;
+  }
+
+  .sim-patient-banner h3 {
+    font-size: 1.2rem !important;
+  }
+
+  .sim-units-badge {
+    width: 100%;
+    min-width: 0 !important;
+  }
+
+  .sim-step-box {
+    padding: 16px 12px !important;
+    border-radius: 16px !important;
+  }
+
+  .sim-wells-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+  }
+
+  .sim-well-card {
+    flex-direction: column !important;
+    justify-content: center;
+    text-align: center !important;
+    padding: 10px 4px !important;
+    gap: 6px !important;
+    min-width: 0;
+  }
+
+  .sim-well-tag {
+    font-size: 0.6rem !important;
+    padding: 3px 6px !important;
+    letter-spacing: 0.02em !important;
+  }
+
+  .sim-well-card svg {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+  }
+
+  .sim-well-card > div > div:first-child {
+    font-size: 0.78rem !important;
+  }
+
+  .sim-well-card > div > div:last-child {
+    font-size: 0.68rem !important;
+    line-height: 1.2;
+  }
+
+  .sim-blood-type-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+  }
+
+  .sim-blood-type-grid button {
+    padding: 10px 4px !important;
+    font-size: 0.9rem !important;
+    min-width: 0 !important;
+  }
+
+  .sim-actions-row {
+    flex-direction: column;
+    align-items: stretch;
   }
 
   /* Requisitos y Evaluación Segura móvil */
@@ -628,6 +820,7 @@ button {
     min-height: 440px !important;
     border-radius: 22px !important;
   }
+
   .eval-segura-inner {
     background-color: rgba(255, 255, 255, 0.88);
     padding: 20px 14px;
@@ -635,6 +828,7 @@ button {
     backdrop-filter: blur(4px);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
   }
+
   .eval-segura-inner h4 {
     font-size: 1.35rem !important;
   }
@@ -643,19 +837,23 @@ button {
   .process-connector-line {
     display: none !important;
   }
+
   .heart-cta-card {
     aspect-ratio: auto !important;
     min-height: 540px !important;
     padding: 24px 16px !important;
     border-radius: 24px !important;
   }
+
   .heart-cta-spacer {
     min-height: 150px !important;
   }
+
   .heart-cta-bottom {
     padding: 18px 14px !important;
     border-radius: 18px !important;
   }
+
   .heart-cta-bottom p {
     font-size: 0.94rem !important;
     margin-bottom: 14px !important;
@@ -666,26 +864,32 @@ button {
     padding: 28px 16px !important;
     border-radius: 22px !important;
   }
+
   .donor-form-card h2 {
     font-size: 1.55rem !important;
   }
+
   .donor-form-card p {
     font-size: 0.98rem !important;
   }
+
   .donor-form-btn {
     padding: 14px 20px !important;
     font-size: 0.96rem !important;
   }
+
   .donor-modal-overlay {
     padding: 10px !important;
     align-items: flex-start !important;
   }
+
   .donor-modal-card {
     padding: 24px 16px !important;
     border-radius: 20px !important;
     max-height: 94vh !important;
     margin: auto 0;
   }
+
   .donor-modal-close {
     top: 12px !important;
     right: 12px !important;
@@ -693,9 +897,11 @@ button {
     height: 34px !important;
     font-size: 1rem !important;
   }
+
   .donor-modal-header {
     padding-top: 26px !important;
   }
+
   .donor-modal-header h3 {
     font-size: 1.35rem !important;
   }
@@ -705,35 +911,23 @@ button {
     padding: 36px 18px !important;
     border-radius: 22px !important;
   }
+
   .quotes-decor-mark {
     font-size: 4.5rem !important;
     top: 8px !important;
     left: 14px !important;
   }
 
-  /* Botón flotante móvil: anclado abajo sin tapar el centro del contenido */
+  /* En celular (<= 768px) ocultar el botón flotante para que nunca tape el contenido;
+     el acceso rápido queda integrado arriba en la barra de navegación */
   .floating-donor-wrapper {
-    top: auto !important;
-    bottom: 14px !important;
-    right: 14px !important;
-    transform: none !important;
-  }
-  .floating-donor-btn {
-    padding: 8px 14px 8px 8px !important;
-    gap: 8px !important;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
-  }
-  .floating-donor-subtext {
     display: none !important;
   }
-  .floating-donor-title {
-    font-size: 0.84rem !important;
-  }
 
-  /* Footer móvil con espacio inferior para que el botón flotante no tape créditos */
+  /* Footer móvil con padding normal */
   .site-footer {
     padding-top: 48px !important;
-    padding-bottom: 92px !important;
+    padding-bottom: 40px !important;
   }
 }
 
@@ -741,6 +935,7 @@ button {
   .responsive-grid-calc {
     grid-template-columns: 1fr !important;
   }
+
   .nav-brand-sub {
     display: none !important;
   }

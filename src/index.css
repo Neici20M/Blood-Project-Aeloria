@@ -425,7 +425,8 @@ button {
   }
 
   .desktop-nav,
-  .nav-links {
+  .nav-links,
+  .sections-dropdown-wrapper {
     display: none !important;
   }
 

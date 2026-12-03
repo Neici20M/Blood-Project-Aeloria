@@ -1,8 +1,10 @@
-import React, { useState } from 'react'
+import React, { useState, useRef } from 'react'
 import { SCIENTIFIC_STATS, DISEASES_DATA } from '../data/bloodData'
+import MobileCarouselNav from './MobileCarouselNav'
 
 export default function Problematic() {
   const [selectedDisease, setSelectedDisease] = useState(0)
+  const statsTrackRef = useRef(null)
 
   return (
     <section id="problematica" className="problematic-section" style={{ paddingTop: '85px', paddingBottom: '90px' }}>
@@ -20,12 +22,16 @@ export default function Problematic() {
         {/* =========================================================================
             PARTE 1: TARJETAS DE ESTADÍSTICAS CIENTÍFICAS (FONDO BLANCO, LETRAS NEGRAS)
            ========================================================================= */}
-        <div className="responsive-grid-cards" style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
-          gap: '22px',
-          marginBottom: '48px'
-        }}>
+        <div
+          ref={statsTrackRef}
+          className="responsive-grid-cards mobile-carousel-track"
+          style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
+            gap: '22px',
+            marginBottom: '48px'
+          }}
+        >
           {SCIENTIFIC_STATS.map((stat, idx) => (
             <div 
               key={idx} 
@@ -86,6 +92,7 @@ export default function Problematic() {
             </div>
           ))}
         </div>
+        <MobileCarouselNav trackRef={statsTrackRef} itemCount={SCIENTIFIC_STATS.length} darkBg={true} />
 
         {/* =========================================================================
             PARTE 2: ENFERMEDADES FRECUENTES EN LORETO (FONDO BLANCO, LETRAS NEGRAS)
@@ -122,7 +129,7 @@ export default function Problematic() {
           </div>
 
           {/* Botones de selección de enfermedad */}
-          <div style={{
+          <div className="disease-tabs-row" style={{
             display: 'flex',
             flexWrap: 'wrap',
             gap: '10px',

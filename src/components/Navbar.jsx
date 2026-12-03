@@ -36,10 +36,10 @@ export default function Navbar({ onOpenDonorModal }) {
     { id: 'solucion-y-solidaridad', title: 'Solución y Solidaridad', icon: '🤝', desc: 'Importancia de donar, vidas salvadas y fraccionamiento' },
     { id: 'calculadora', title: 'Calculadora de vidas', icon: '🧮', desc: 'Calcula en tiempo real el impacto de tus donaciones' },
     { id: 'motivacion', title: 'Motivación para donar', icon: '💡', desc: '4 razones biológicas y humanas para donar hoy' },
-    { id: 'mitos', title: 'Mitos vs Realidad', icon: '⚖️', desc: 'Tarjetas 3D interactivas con evidencia médica' },
-    { id: 'simulador', title: 'Simulador Clínico', icon: '🧪', desc: 'Retos de tipificación y transfusión en urgencias' },
     { id: 'requisitos', title: 'Requisitos para donar', icon: '📋', desc: 'Autotest y checklist de aptitud física' },
     { id: 'proceso', title: 'Proceso de donación', icon: '🔄', desc: 'Los 4 pasos clínicos seguros y sin dolor' },
+    { id: 'mitos', title: 'Mitos vs Realidad', icon: '⚖️', desc: 'Tarjetas 3D interactivas con evidencia médica' },
+    { id: 'simulador', title: 'Simulador Clínico', icon: '🧪', desc: 'Retos de tipificación y transfusión en urgencias' },
     { id: 'formulario', title: 'Registro de Donante', icon: '✍️', desc: 'Globo de registro voluntario y carnet digital' },
   ]
 
@@ -119,9 +119,10 @@ export default function Navbar({ onOpenDonorModal }) {
               <li><a href="#problematica" className="nav-link">Problemática</a></li>
               <li><a href="#solucion-y-solidaridad" className="nav-link">Solución</a></li>
               <li><a href="#calculadora" className="nav-link">Calculadora</a></li>
+              <li><a href="#requisitos" className="nav-link">Requisitos</a></li>
+              <li><a href="#proceso" className="nav-link">Proceso</a></li>
               <li><a href="#mitos" className="nav-link">Mitos</a></li>
               <li><a href="#simulador" className="nav-link">Simulador</a></li>
-              <li><a href="#proceso" className="nav-link">Proceso</a></li>
             </ul>
           </nav>
 

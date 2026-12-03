@@ -1,8 +1,10 @@
-import React, { useState } from 'react'
+import React, { useState, useRef } from 'react'
 import { MYTHS_AND_FACTS } from '../data/bloodData'
+import MobileCarouselNav from './MobileCarouselNav'
 
 export default function MythsVsFacts() {
   const [flippedCards, setFlippedCards] = useState({})
+  const mythsTrackRef = useRef(null)
 
   const toggleFlip = (id) => {
     setFlippedCards(prev => ({
@@ -137,11 +139,15 @@ export default function MythsVsFacts() {
         </div>
 
         {/* Grid de Tarjetas 3D Giratorias (Flip Cards) */}
-        <div className="responsive-grid-cards" style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(310px, 1fr))',
-          gap: '28px'
-        }}>
+        <div
+          ref={mythsTrackRef}
+          className="responsive-grid-cards mobile-carousel-track"
+          style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(310px, 1fr))',
+            gap: '28px'
+          }}
+        >
           {MYTHS_AND_FACTS.map((item) => {
             const isFlipped = !!flippedCards[item.id]
 
@@ -366,6 +372,7 @@ export default function MythsVsFacts() {
             )
           })}
         </div>
+        <MobileCarouselNav trackRef={mythsTrackRef} itemCount={MYTHS_AND_FACTS.length} darkBg={true} />
 
       </div>
     </section>

@@ -1,7 +1,10 @@
-import React from 'react'
+import React, { useRef } from 'react'
 import { BLOOD_COMPONENTS } from '../data/bloodData'
+import MobileCarouselNav from './MobileCarouselNav'
 
 export default function SolucionYSolidaridad() {
+  const impactTrackRef = useRef(null)
+  const fraccTrackRef = useRef(null)
   return (
     <section 
       id="solucion-y-solidaridad" 
@@ -26,12 +29,16 @@ export default function SolucionYSolidaridad() {
         {/* =========================================================================
             PARTE 1: LAS 3 TARJETAS PRINCIPALES DE IMPACTO (FONDO CLARO, LETRAS NEGRAS)
            ========================================================================= */}
-        <div className="responsive-grid-cards" style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-          gap: '26px',
-          marginBottom: '50px'
-        }}>
+        <div
+          ref={impactTrackRef}
+          className="responsive-grid-cards mobile-carousel-track"
+          style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+            gap: '26px',
+            marginBottom: '50px'
+          }}
+        >
           
           {/* 1. Salva vidas */}
           <div 
@@ -193,6 +200,7 @@ export default function SolucionYSolidaridad() {
           </div>
 
         </div>
+        <MobileCarouselNav trackRef={impactTrackRef} itemCount={3} darkBg={true} />
 
         {/* =========================================================================
             PARTE 2: LA CIENCIA DEL FRACCIONAMIENTO (FONDO CLARO, LETRAS NEGRAS)
@@ -228,11 +236,15 @@ export default function SolucionYSolidaridad() {
             </p>
           </div>
 
-          <div className="responsive-grid-cards" style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
-            gap: '22px'
-          }}>
+          <div
+            ref={fraccTrackRef}
+            className="responsive-grid-cards mobile-carousel-track"
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+              gap: '22px'
+            }}
+          >
             {BLOOD_COMPONENTS.map((comp, idx) => (
               <div 
                 key={idx}
@@ -286,6 +298,7 @@ export default function SolucionYSolidaridad() {
               </div>
             ))}
           </div>
+          <MobileCarouselNav trackRef={fraccTrackRef} itemCount={BLOOD_COMPONENTS.length} darkBg={false} />
 
           <div style={{
             marginTop: '30px',

@@ -51,19 +51,19 @@ export default function App() {
         {/* 7. Motivación para donar: 4 tarjetas animadas */}
         <MotivationCards />
 
-        {/* 8. Mitos y verdades interactivo en 3D */}
-        <MythsVsFacts />
-
-        {/* 9. Simulador clínico interactivo de tipificación y transfusión */}
-        <BloodSimulator />
-
-        {/* 10. Requisitos para donar (checklist interactivo) */}
+        {/* 8. Requisitos para donar (checklist interactivo) */}
         <Requirements />
 
-        {/* 10. Proceso de donación en 4 pasos */}
+        {/* 9. Proceso de donación en 4 pasos */}
         <DonationProcess />
 
-        {/* 11. Sección final con el botón inferior de registro */}
+        {/* 10. Mitos y verdades interactivo en 3D */}
+        <MythsVsFacts />
+
+        {/* 11. Simulador clínico interactivo de tipificación y transfusión */}
+        <BloodSimulator />
+
+        {/* 12. Sección final con el botón inferior de registro */}
         <DonorForm onOpenDonorModal={handleOpenDonorModal} />
 
         {/* 12. Frases motivadoras inspiracionales */}

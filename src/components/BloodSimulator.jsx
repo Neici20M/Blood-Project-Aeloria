@@ -111,7 +111,7 @@ export default function BloodSimulator() {
   const [selectedBags, setSelectedBags] = useState({})
   const [evaluation, setEvaluation] = useState(null)
   const [stabilizedIds, setStabilizedIds] = useState([])
-  const [showRules, setShowRules] = useState(true)
+  const [showRules, setShowRules] = useState(() => (typeof window !== 'undefined' ? window.innerWidth > 768 : true))
 
   const currentCase = CLINICAL_CASES[caseIndex]
   const totalSelectedBags = Object.values(selectedBags).reduce((sum, qty) => sum + qty, 0)

@@ -1,7 +1,9 @@
-import React from 'react'
+import React, { useRef } from 'react'
 import { DONATION_STEPS } from '../data/bloodData'
+import MobileCarouselNav from './MobileCarouselNav'
 
 export default function DonationProcess() {
+  const stepsTrackRef = useRef(null)
   return (
     <section id="proceso" className="section-white">
       <div className="container">
@@ -33,13 +35,17 @@ export default function DonationProcess() {
           }} />
 
           {/* Grid de los 4 pasos dentro de tarjetas blancas elevadas */}
-          <div className="responsive-grid-steps" style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
-            gap: '24px',
-            position: 'relative',
-            zIndex: 2
-          }}>
+          <div
+            ref={stepsTrackRef}
+            className="responsive-grid-steps mobile-carousel-track"
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+              gap: '24px',
+              position: 'relative',
+              zIndex: 2
+            }}
+          >
             {DONATION_STEPS.map((step) => (
               <div 
                 key={step.step}
@@ -120,6 +126,7 @@ export default function DonationProcess() {
               </div>
             ))}
           </div>
+          <MobileCarouselNav trackRef={stepsTrackRef} itemCount={DONATION_STEPS.length} darkBg={true} />
         </div>
 
         {/* =========================================================================

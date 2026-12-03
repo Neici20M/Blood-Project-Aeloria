@@ -1,7 +1,9 @@
-import React from 'react'
+import React, { useRef } from 'react'
 import { MOTIVATION_CARDS } from '../data/bloodData'
+import MobileCarouselNav from './MobileCarouselNav'
 
 export default function MotivationCards() {
+  const trackRef = useRef(null)
   return (
     <section id="motivacion" className="section-beige" style={{ position: 'relative' }}>
       <div className="container">
@@ -16,11 +18,15 @@ export default function MotivationCards() {
         </div>
 
         {/* 4 Tarjetas Animadas e Interactivas con microinteracciones */}
-        <div className="responsive-grid-cards" style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
-          gap: '28px'
-        }}>
+        <div
+          ref={trackRef}
+          className="responsive-grid-cards mobile-carousel-track"
+          style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+            gap: '28px'
+          }}
+        >
           {MOTIVATION_CARDS.map((card, idx) => (
             <div 
               key={card.id}
@@ -152,6 +158,7 @@ export default function MotivationCards() {
             </div>
           ))}
         </div>
+        <MobileCarouselNav trackRef={trackRef} itemCount={MOTIVATION_CARDS.length} darkBg={true} />
 
       </div>
     </section>
